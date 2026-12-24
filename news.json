@@ -1,0 +1,165 @@
+[
+ {
+  "at": "2026-12-24T10:50:00Z",
+  "date": "2026-12-24",
+  "headline": "Opus 5.6 is out, and what really keeps customers loyal",
+  "items": [
+   {
+    "d": "Two new models for coding, analysis and visual work. Opus is built for long, complex jobs; Sonnet is for fast everyday work and is also on the Free plan.",
+    "must": true,
+    "s": "claude",
+    "src": "Anthropic",
+    "t": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "when": "21 Dec",
+    "why": "give Opus the long jobs, such as checking a full customer case, and Sonnet the quick drafts."
+   },
+   {
+    "d": "A study of more than 75,000 customers, written up in Harvard Business Review, found that going above and beyond barely changes loyalty. Making the customer do less work does.",
+    "must": true,
+    "s": "work",
+    "src": "SmartCompany on the HBR study",
+    "t": "Customers stay when things are easy, not when you wow them",
+    "url": "https://www.smartcompany.com.au/marketing/20100816-why-you-should-stop-trying-to-delight-your-customers/",
+    "when": "a classic from 2010",
+    "why": "before you send a reply today, ask: can they finish this without writing to us again?"
+   },
+   {
+    "d": "One project can pass a message to another, after you allow it once or always. It is in beta on the Pro, Max and Ultra plans.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "Claude projects can now send messages to each other",
+    "url": "https://claude.com/changelog/projects-can-message-each-other",
+    "when": "22 Dec",
+    "why": "one agent could find the cause and pass it to another that writes the reply. Check if your work plan has it."
+   },
+   {
+    "d": "One of them takes away tax officers' power to arrest and raises the limit for prosecution to ₹5 crore.",
+    "must": true,
+    "s": "india",
+    "src": "Outlook India",
+    "t": "Lok Sabha passes three GST amendment bills",
+    "url": "https://www.outlookindia.com/national/breaking-news-live-updates-parliament-winter-session-delhi-ncr-fog-smog-alert-up-election-2027-dec-24",
+    "when": "24 Dec",
+    "why": ""
+   },
+   {
+    "d": "The freeze on tariffs against each other now runs to 10 July 2027.",
+    "must": true,
+    "s": "world",
+    "src": "WORLD",
+    "t": "US and China extend their trade truce by six months",
+    "url": "https://wng.org/podcasts/thursday-morning-news-december-24-2026-1798073401",
+    "when": "24 Dec",
+    "why": "calmer trade usually means fewer sudden swings in prices and markets."
+   },
+   {
+    "d": "It kept a new model away from research on building better AI for 14 days, then published what it learned.",
+    "s": "claude",
+    "src": "Anthropic",
+    "t": "Anthropic tests a speed limit on AI improving itself",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "when": "21 Dec",
+    "why": ""
+   },
+   {
+    "d": "A Claude-run scanner has reported about 85,000 security problems to 594 projects since October. Maintainers had fixed a quarter of them by 15 December.",
+    "s": "claude",
+    "src": "AI Weekly",
+    "t": "Claude has helped fix 21,337 open-source bugs",
+    "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches",
+    "when": "23 Dec",
+    "why": "find, prove, then hand over is the same pattern as solving a customer case."
+   },
+   {
+    "d": "A second agent checks each action before it runs. In Google's tests, successful trick attacks fell to about a third, and roughly 99% of normal actions still went through.",
+    "s": "ai",
+    "src": "AI Weekly",
+    "t": "Google DeepMind puts a guard on its AI agents",
+    "url": "https://aiweekly.co/alerts/google-deepmind-rolls-out-real-time-security-oversight-agent-cuts-successful",
+    "when": "23 Dec",
+    "why": "a check before every action is a good rule for any agent you build."
+   },
+   {
+    "d": "GPT-6.3 Astra now runs inside ChatGPT for Financial Services. OpenAI says it beats an Anthropic model on its own banking tests at lower cost.",
+    "s": "ai",
+    "src": "AI Weekly",
+    "t": "OpenAI adds its newest model to ChatGPT for finance teams",
+    "url": "https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services",
+    "when": "23 Dec",
+    "why": ""
+   },
+   {
+    "d": "The government told Parliament the first flight without crew has slipped from December. The flight with astronauts is now planned for 2028.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Gaganyaan's first test flight moves to early 2027",
+    "url": "https://indianopinion.org/gaganyaans-first-uncrewed-flight-targeted-for-early-2027/",
+    "when": "24 Dec",
+    "why": ""
+   },
+   {
+    "d": "It started hours after heavy Russian strikes. Reports of the number killed differ, from 19 to 27.",
+    "s": "world",
+    "src": "Globe TV",
+    "t": "A Christmas ceasefire begins in Ukraine",
+    "url": "https://globetv.app/news/world-news-24-hours-december-24-2026",
+    "when": "24 Dec",
+    "why": ""
+   },
+   {
+    "d": "That is down roughly 741 points, or 0.9%, from Wednesday's close of 82,965.",
+    "s": "money",
+    "src": "Yahoo Finance",
+    "t": "Sensex ends lower at about 82,224",
+    "url": "https://finance.yahoo.com/quote/%5EBSESN/history/",
+    "when": "24 Dec",
+    "why": "one day says little about a monthly SIP that runs all year."
+   }
+  ],
+  "learn": {
+   "prompt": "Explain commit, branch and pull request to me like I am 15, using a support ticket as the example. Then ask me three quick questions to check I understood, one at a time.",
+   "steps": [
+    "Open your repo on github.com and press Add file, then Create new file.",
+    "Name it README.md and write three lines: what it is, who it is for, what is next.",
+    "Press Commit changes and write a short note, such as First README.",
+    "Open the History of the file and look at your saved version."
+   ],
+   "t": "make your first commit on GitHub",
+   "why": "Every tool you build this year can live there, with its full history. A commit is just a saved version with a note."
+  },
+  "quiz": [
+   {
+    "a": 1,
+    "o": [
+     "Sonnet 5.6",
+     "Opus 5.6",
+     "Both do the same job"
+    ],
+    "q": "Which new Claude model is built for long, complex jobs?",
+    "why": "Sonnet is for fast, everyday work."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Making things easy for them",
+     "Free gifts and surprises",
+     "Longer, warmer messages"
+    ],
+    "q": "What did the big study say keeps customers loyal?",
+    "why": "Less effort for the customer beats wowing them."
+   },
+   {
+    "a": 2,
+    "o": [
+     "One year",
+     "Three months",
+     "Six months"
+    ],
+    "q": "For how long did the US and China extend their trade truce?",
+    "why": "It now runs to 10 July 2027."
+   }
+  ]
+ }
+]

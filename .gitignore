@@ -1,0 +1,3 @@
+# never upload a saved copy of your own data
+*copy*.json
+one-percent-*.json

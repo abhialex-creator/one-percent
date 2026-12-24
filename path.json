@@ -1,0 +1,643 @@
+{
+"warm": [
+"Weigh yourself after waking up and write it in Health.",
+"Read Luke 2 slowly and call one person you love.",
+"Buy the food for your first week. The list is in Health.",
+"Link your UPI app only to your spending account.",
+"Pick your gym time and tell one person about it.",
+"Walk 7,000 steps today to get ready for 10,000.",
+"Write one sentence: by December 2027 I will be…",
+"Clean your desk, charge everything, sleep on time."
+],
+"first": [
+"Do all your ticks today, even badly. Starting is the win.",
+"Log every meal today, so you see where your protein comes from.",
+"Plan next week: gym days, groceries and your top three."
+],
+"weeks": [
+{
+"t": "Ask Claude better",
+"d": [
+"Rewrite one old prompt with a goal, the details and an example.",
+"Give Claude a role, a reader and a length. Compare the two answers.",
+"Ask Claude to question you first, before it answers.",
+"Paste a messy email. Ask for facts, asks and next step in a table.",
+"Save your best prompt of the week in a note called My prompts.",
+"Beat one gym lift by one rep.",
+"Write three wins from your first full week."
+]
+},
+{
+"t": "Turn a habit into a Skill",
+"d": [
+"List five things you explain to Claude again and again.",
+"Pick one. Write it as ten clear steps.",
+"Ask Claude to turn those steps into a Skill.",
+"Test the Skill on two old examples. Note what it missed.",
+"Fix the Skill with one new rule and test it again.",
+"Cook one high-protein meal in bulk for three days.",
+"Put your phone away for one full hour with family."
+]
+},
+{
+"t": "Notice more",
+"d": [
+"Walk 30 minutes somewhere new, without music.",
+"Ask someone in your family a question you never asked before.",
+"Write down one thing you believed last year that has changed.",
+"Teach Claude your writing style with three real messages of yours.",
+"Explain one AI idea to a friend in two sentences.",
+"Do the workout you like least first.",
+"Read your notes since 1 January. Mark the best one."
+]
+},
+{
+"t": "Finish what you start",
+"d": [
+"Close three small tasks you have been avoiding.",
+"Turn your worst task into a checklist of five steps.",
+"Work 25 minutes on one thing with notifications off.",
+"Say no, politely, to one thing that is not your job today.",
+"Send one update before anyone asks for it.",
+"Check your weight trend, not today's number.",
+"Do the January review: keep one, stop one, start one."
+]
+},
+{
+"t": "Connect your tools",
+"d": [
+"Write down which apps you copy and paste between.",
+"Learn what a connector is: explain it in one line.",
+"Ask Claude a question that needs two of your apps together.",
+"Find one lookup you do daily. Let a connector do it.",
+"List what a connector must never do without you.",
+"Try one new vegetable this week.",
+"Plan the week with only three big things."
+]
+},
+{
+"t": "Let it run on its own",
+"d": [
+"Pick one job you repeat every day at the same time.",
+"Write what a perfect result of that job looks like.",
+"Ask Claude to set it up as a scheduled task.",
+"Read its first result line by line. Note every mistake.",
+"Improve the instructions with one rule and one example.",
+"Take the stairs all day.",
+"Thank someone who helped you this month."
+]
+},
+{
+"t": "Listen better",
+"d": [
+"In one call, repeat the problem back before you answer.",
+"Write down names and places as you hear them.",
+"Listen to five minutes of an accent you find hard.",
+"Ask \"could you spell that for me?\" without saying sorry.",
+"Replay one tough moment. Write a better sentence for it.",
+"Stretch for ten minutes after your workout.",
+"Call an old friend for ten minutes."
+]
+},
+{
+"t": "Make your agent useful",
+"d": [
+"Write the one job your agent should do, in one sentence.",
+"List three times it should stop and ask you.",
+"Run it on one real case, side by side with your own work.",
+"Count what it got right, wrong and missed.",
+"Show it to a teammate and ask one honest question.",
+"Check your food log: which meal is lowest in protein?",
+"Do the February review: keep one, stop one, start one."
+]
+},
+{
+"t": "Test before you trust",
+"d": [
+"Collect five old solved cases as a test set.",
+"Write the right answer for each one first.",
+"Run your agent on all five. Score it out of five.",
+"Find the pattern in what it got wrong.",
+"Fix one thing, run all five again, compare.",
+"Add a little weight to your main lift.",
+"Write what you would tell yourself on 1 January."
+]
+},
+{
+"t": "Prove it",
+"d": [
+"Take one answer you gave. Find the proof behind it.",
+"Practise saying: I checked this, and this is what I saw.",
+"Mark every guess in a draft. Check or cut each one.",
+"Ask Claude to argue against your answer.",
+"Write a two-line rule for when to say \"I don't know yet\".",
+"Walk 20 minutes after your biggest meal.",
+"Give someone a specific compliment."
+]
+},
+{
+"t": "Go one level deeper",
+"d": [
+"Pick a problem that keeps coming back.",
+"Ask \"why\" five times and write each answer.",
+"Draw how the thing works with boxes and arrows.",
+"Explain the cause to a beginner in three lines.",
+"Share the drawing with one teammate.",
+"Try a new exercise for your weakest muscle.",
+"Tidy your money page and check this month's boxes."
+]
+},
+{
+"t": "Write shorter",
+"d": [
+"Cut one message to half its length.",
+"Put the answer in your first line, all day.",
+"Swap five long words for short ones.",
+"Read a message aloud before you send it.",
+"Ask Claude to mark every sentence that adds nothing.",
+"Drink a glass of water before each meal.",
+"Plan your best day of next week in detail."
+]
+},
+{
+"t": "Quarter check",
+"d": [
+"Compare your weight, lifts and savings with January.",
+"Pick the tick you missed most. Make it easier.",
+"Delete three apps or alerts that waste your time.",
+"List what you can do now that you could not in January.",
+"Choose one skill to go all in on this quarter.",
+"Take one photo of your progress, for you only.",
+"Rest properly today. No guilt."
+]
+},
+{
+"t": "Meet GitHub",
+"d": [
+"Learn commit, branch and pull request in plain words.",
+"Make a new repo with a README of three lines.",
+"Change the README and commit it with a clear note.",
+"Look at the history and undo one small change.",
+"Find a project you like and read its README.",
+"Do your workout ten minutes earlier.",
+"Write down one thing you are proud of."
+]
+},
+{
+"t": "Work in branches",
+"d": [
+"Make a branch and change one file on it.",
+"Open a pull request to yourself.",
+"Ask Claude to review it and explain each comment.",
+"Merge it and delete the branch.",
+"Write a note on how you did it, for future you.",
+"Hit your protein with home food only.",
+"Spend an hour with no screen."
+]
+},
+{
+"t": "Put a project online",
+"d": [
+"Pick one small thing you made this year.",
+"Write what it does, for whom, and how to use it.",
+"Clean out anything private before you upload it.",
+"Upload it and ask a friend to follow your steps.",
+"Fix the step where your friend got stuck.",
+"Beat your January number on one main lift.",
+"Message someone doing the work you want to do."
+]
+},
+{
+"t": "Read code without fear",
+"d": [
+"Open a small script. Guess what each line does.",
+"Ask Claude to check your guesses.",
+"Change one word on screen and see what happens.",
+"Break it on purpose, then repair it.",
+"Explain the script to someone who does not code.",
+"Count your steps by hour. Find your laziest hour.",
+"Do the April review: keep one, stop one, start one."
+]
+},
+{
+"t": "Start Claude Code",
+"d": [
+"Read what Claude Code can do and pick one use.",
+"Open it on a small practice folder.",
+"Ask it to explain the folder to you.",
+"Ask for one tiny change. Read the change before you accept.",
+"Save the work with a clear commit.",
+"Prepare your lunches for three days.",
+"Plan a tool you wish you had at work."
+]
+},
+{
+"t": "Design your tool",
+"d": [
+"Write the problem in one line and who has it.",
+"Sketch the one screen it needs.",
+"List what it must do, and cut the list in half.",
+"Ask Claude Code for the first rough version.",
+"Use it once for real. Write three complaints.",
+"Try a longer walk: 45 minutes.",
+"Tell one person what you are building."
+]
+},
+{
+"t": "Build it",
+"d": [
+"Fix the most annoying complaint first.",
+"Add one check that stops a wrong input.",
+"Test it with bad data on purpose.",
+"Ask a teammate to try it while you stay silent.",
+"Write down where they got stuck.",
+"Lower the weight and do one lift with perfect form.",
+"Rest your eyes: one evening without videos."
+]
+},
+{
+"t": "Ship it",
+"d": [
+"Fix the one thing that stopped your teammate.",
+"Write a five-line guide.",
+"Show it to three people.",
+"Ask each: would you use this tomorrow? Why?",
+"Decide: keep, change or drop. Write the reason.",
+"Celebrate with a meal you love and still log it.",
+"Do the May review: keep one, stop one, start one."
+]
+},
+{
+"t": "Think in tables",
+"d": [
+"Turn a messy list into rows and columns.",
+"Sort it. What surprises you?",
+"Learn filter and use it on real work.",
+"Make one pivot table with Claude's help.",
+"Write one true sentence the table proves.",
+"Do ten push-ups after each break.",
+"Send money home and call to say hello."
+]
+},
+{
+"t": "First steps in SQL",
+"d": [
+"Learn SELECT and WHERE with one example each.",
+"Ask Claude for five easy practice questions.",
+"Solve three without help.",
+"Learn COUNT and GROUP BY.",
+"Turn one work question into SQL, in words first.",
+"Swap one fried snack for roasted chana.",
+"Read one chapter of a book on paper."
+]
+},
+{
+"t": "Ask better questions of data",
+"d": [
+"Write one question your team argues about.",
+"List the numbers that would settle it.",
+"Find one of them today.",
+"Check it a second way.",
+"Share the answer in two lines.",
+"Weigh, log, and compare with four weeks ago.",
+"Forgive yourself for one missed day. Plan the next."
+]
+},
+{
+"t": "Half-year ready",
+"d": [
+"List everything you finished since January.",
+"List what you started and dropped. Pick one to revive.",
+"Ask two people what you got better at.",
+"Update your CV with one real result.",
+"Write your second-half goal in one line.",
+"Test yourself: one set of your best lift, done well.",
+"Say thank you to God for five specific things."
+]
+},
+{
+"t": "Halfway",
+"d": [
+"Compare your savings with the plan. Adjust one thing.",
+"Compare your weight with the plan. Adjust one thing.",
+"Reset your three most important ticks.",
+"Clear your desktop, downloads and photos for 15 minutes.",
+"Tell someone your goal for December.",
+"Take a full rest day and enjoy it.",
+"Write a letter to yourself for 31 December."
+]
+},
+{
+"t": "Hello Python",
+"d": [
+"Run your first line: print your name.",
+"Learn variables using your monthly budget.",
+"Make Python add up five numbers.",
+"Learn if and else with a real rule from work.",
+"Ask Claude for a tiny quiz on this week.",
+"Try cooking soya chunks a new way.",
+"Visit or call a relative."
+]
+},
+{
+"t": "Loops and lists",
+"d": [
+"Make a list of ten things and print each one.",
+"Loop through it and count something.",
+"Clean a messy list of names with code.",
+"Save the result to a file.",
+"Explain a loop using a daily habit.",
+"Walk to one place you usually ride to.",
+"Plan three meals for next week."
+]
+},
+{
+"t": "Automate one boring task",
+"d": [
+"Pick a task you hate that takes ten minutes.",
+"Write its steps in plain words.",
+"Build half of it with Claude.",
+"Finish it and time the difference.",
+"Note how many minutes it saves each month.",
+"Add five minutes of core work after the gym.",
+"Give one hour to your family with full attention."
+]
+},
+{
+"t": "Handle mistakes calmly",
+"d": [
+"Break your script. Read the error slowly.",
+"Learn try and except with one example.",
+"Write a clear message for when it fails.",
+"Look at a mistake you made. Write the lesson, not the blame.",
+"Own one small error out loud today.",
+"Go to bed 30 minutes earlier.",
+"Do the July review: keep one, stop one, start one."
+]
+},
+{
+"t": "See the story in numbers",
+"d": [
+"Find a chart you love. Write why it works.",
+"Turn five numbers into one simple chart.",
+"Remove everything from it that is not needed.",
+"Write the finding as the title.",
+"Show it to someone for five seconds. What did they see?",
+"Do your steps before your shift starts.",
+"Choose one worry and make a plan for it."
+]
+},
+{
+"t": "Build a small dashboard",
+"d": [
+"Pick three numbers that matter to your team.",
+"Write where each number comes from.",
+"Build it with Claude in one sitting.",
+"Check every number by hand once.",
+"Remove one number nobody uses.",
+"Try a new protein breakfast.",
+"Do something kind without telling anyone."
+]
+},
+{
+"t": "Make people care",
+"d": [
+"Start one update with why it matters.",
+"Tell a customer story in four lines.",
+"Replace one table with one clear sentence.",
+"Practise a one-minute talk on your phone.",
+"Watch it once and fix one thing.",
+"Rest one muscle group fully and walk instead.",
+"Clean out clothes you do not wear."
+]
+},
+{
+"t": "Know your customer",
+"d": [
+"Read five customer messages. Find the feeling behind each.",
+"List the three things customers ask most.",
+"Rewrite one answer so nobody needs to ask again.",
+"Ask a customer one good question.",
+"Share one insight with your manager.",
+"Eat slowly for every meal today.",
+"Look at your year board. Which week was best, and why?"
+]
+},
+{
+"t": "Be useful to the team",
+"d": [
+"Ask a teammate: what is slowing you down?",
+"Fix one small thing for them.",
+"Write a how-to for something only you know.",
+"Give credit to someone in public.",
+"Ask your manager for one piece of honest feedback.",
+"Do the August review: keep one, stop one, start one.",
+"Rest, and prepare your week."
+]
+},
+{
+"t": "Speak clearly",
+"d": [
+"Record yourself for one minute. Count the \"ums\".",
+"Speak 10% slower in one call.",
+"Pause two seconds before you answer.",
+"Say one hard name right. Ask if you need to.",
+"Explain your job in 20 seconds.",
+"Beat your own best walking time for 3 km.",
+"Read a Psalm aloud."
+]
+},
+{
+"t": "Teach one thing",
+"d": [
+"Choose one skill your team would love.",
+"Write three points and one example.",
+"Make one slide or one page.",
+"Teach it to one person first.",
+"Improve it and offer it to the team.",
+"Make a high-protein snack box for the week.",
+"Rest your voice and your phone tonight."
+]
+},
+{
+"t": "Handle hard talks",
+"d": [
+"Write the hardest reply you owe someone.",
+"Start it with what is true and kind.",
+"Say no with a reason and another option.",
+"Ask \"what would a good result look like for you?\"",
+"Write what you learned from the talk.",
+"Try yoga or stretching for 15 minutes.",
+"Pray for someone you find difficult."
+]
+},
+{
+"t": "Third quarter check",
+"d": [
+"Add up your savings. Celebrate or correct.",
+"Check your weight trend over nine months.",
+"List five things you taught or shared.",
+"Ask Claude to review your last ten 1% notes.",
+"Pick what to finish before December.",
+"Upgrade one worn-out thing you use daily.",
+"Do the September review: keep one, stop one, start one."
+]
+},
+{
+"t": "Take back your time",
+"d": [
+"Track your phone time today, honestly.",
+"Remove the app that took the most.",
+"Put your two hardest hours on the calendar.",
+"Batch all small replies into two slots.",
+"End work with tomorrow's first step written down.",
+"Do your workout without your phone.",
+"Have one meal with no screen."
+]
+},
+{
+"t": "Agents that check agents",
+"d": [
+"Ask one Claude chat to check the work of another.",
+"Write the checklist the checker should use.",
+"Run it on three real drafts.",
+"Count how many mistakes it caught.",
+"Decide where a human must always look.",
+"Add 1,000 steps to today.",
+"Write to a mentor or a teacher."
+]
+},
+{
+"t": "Make it safe",
+"d": [
+"List what your tools can send, change or delete.",
+"Turn off one permission you do not need.",
+"Write what happens if a tool is wrong at 2 AM.",
+"Learn one common scam and tell your family.",
+"Change one weak password.",
+"Cook dinner for someone.",
+"Back up your photos and this app."
+]
+},
+{
+"t": "Cut one habit",
+"d": [
+"Name the habit that costs you most.",
+"Find what triggers it. Write the time and place.",
+"Make it harder to start: move it, block it, hide it.",
+"Replace it with a two-minute better thing.",
+"Reward yourself for five days without it.",
+"Do one lift you have avoided.",
+"Do the October review: keep one, stop one, start one."
+]
+},
+{
+"t": "Think like a product person",
+"d": [
+"Pick a feature people complain about.",
+"Write the problem without naming a solution.",
+"Find out how many people it touches.",
+"Suggest the smallest fix that helps.",
+"Send it to the right person in five lines.",
+"Walk while you take one call.",
+"Name three people who made your year better."
+]
+},
+{
+"t": "Know the business",
+"d": [
+"Learn how your company makes money, in three lines.",
+"Learn what makes a customer leave.",
+"Read one page on a competitor.",
+"Link one of your tasks to money or retention.",
+"Ask someone in sales one question.",
+"Plan a protein-rich festive plate.",
+"Set aside money for gifts now."
+]
+},
+{
+"t": "Grow your value",
+"d": [
+"List five results from this year with numbers.",
+"Turn one into a two-line story.",
+"Update your CV and profile.",
+"Practise asking for what you want, out loud.",
+"Book a career talk with your manager.",
+"Train legs. No excuses.",
+"Take one quiet hour to rest and think."
+]
+},
+{
+"t": "Understand your money",
+"d": [
+"Find out what your mutual fund really holds.",
+"Find the yearly fee your fund charges.",
+"Check how many months your savings would cover.",
+"Work out compounding with your own numbers.",
+"Read what your health insurance covers.",
+"Walk after dinner every day this week, starting today.",
+"Decide what your savings are for. Write it down."
+]
+},
+{
+"t": "Finish strong",
+"d": [
+"List what is still open for the year.",
+"Drop one. Finish one today.",
+"Do the next one for 25 minutes.",
+"Check the last month of the money plan.",
+"Ask someone to check your best work.",
+"Repeat your January workout. Feel the difference.",
+"Do the November review: keep one, stop one, start one."
+]
+},
+{
+"t": "Give back",
+"d": [
+"Help someone start their own 1% habit.",
+"Write a kind review for a place you like.",
+"Share a tool you built with someone who needs it.",
+"Give something you do not use.",
+"Thank your manager for one specific thing.",
+"Choose rest over one extra workout.",
+"Plan Christmas with your family."
+]
+},
+{
+"t": "Look back",
+"d": [
+"Scroll through your year board. Mark three turning points.",
+"Write the five best lessons of 2027.",
+"List ten things you can do now.",
+"Ask Claude to find patterns in your weekly notes.",
+"Pick the one habit that changed the most.",
+"Measure your weight and lifts one last time.",
+"Say sorry to someone if you need to."
+]
+},
+{
+"t": "Plan 2028",
+"d": [
+"Write what you want 2028 to feel like.",
+"Choose three goals only.",
+"Turn each goal into one daily tick.",
+"Set your savings plan for January.",
+"Share your goals with one person you trust.",
+"Enjoy the food. Stop when you are full.",
+"Rest and be thankful."
+]
+},
+{
+"t": "The last days",
+"d": [
+"Finish your year in review on one page.",
+"Delete, archive, clean: 20 minutes.",
+"Read your letter to yourself.",
+"Thank three people by name.",
+"Do all your ticks one last time. You did it.",
+"Rest.",
+"Begin again."
+]
+}
+]
+}
