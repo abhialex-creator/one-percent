@@ -2,10 +2,25 @@
 (()=>{
 const KEY='one-percent',U='data/users/me';
 let D={};try{D=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
+/* a starting focus, goals and one thing to learn for each month; the money goals come from the person's own numbers */
+const YEAR=`Show up every day. Never miss twice.|Prompting and Claude Skills|Set up an automatic transfer to savings for salary day;20 days with half the ticks or more;Choose the one agent I will own
+Protect the routine on busy weeks|Connectors and scheduled tasks|Agent version 1 running on real work;Every Sunday review done
+Close the first quarter strong|Testing an agent on old work|$3 put away by 31 March;Write a one-page quarter review
+Get stronger: beat every main lift from January|GitHub basics: commits, branches, pull requests|Put one project on GitHub;No missed workout week
+Build one small tool from start to finish|Claude Code|Ship the tool and show it to someone
+Halfway check: fix the weakest tick|Reading data with sheets and simple SQL|$6 put away by 30 June;Halfway review: keep, stop, start
+Restart strong for the second half|Python basics|Finish one beginner course;Automate one boring task
+Go deeper, not wider|Dashboards and telling a story with numbers|One dashboard my team really uses
+Share what I know|Presenting and writing clearly|$9 put away by 30 September;Teach one thing to the team
+Cut what wastes time|Agents that check other agents|Drop one habit that costs an hour a day
+Finish the money goal early if I can|Product thinking: the problem behind the request|Check the money goal: one month left
+Close the year and plan the next|My year in review|$12 put away by 31 December;Write the year in review;Set the 2028 plan`.split('\n');
+const plan=()=>{const st=D[U+'/settings'];if(!st||D[U+'/seeded'])return;D[U+'/seeded']={at:Date.now()};const m=st.money||{},per=(+m.pay||0)-(+m.live||0)-String(m.bills||'').split('\n').reduce((a,l)=>a+(+(l.split('|')[1]||'').replace(/[^\d.]/g,'')||0),0);
+ YEAR.forEach((l,i)=>{const k=U+'/lists/months/2027-'+String(i+1).padStart(2,'0'),[focus,learn,g]=l.split('|');if(!D[k]?.focus)D[k]={...D[k],focus,learn,goals:g.split(';').filter(t=>per>0||t[0]!='$').map(t=>({t:t.replace(/^\$(\d+)/,(_,n)=>'₹'+(per*n).toLocaleString('en-IN')),d:false}))}});try{localStorage.setItem(KEY,JSON.stringify(D))}catch{}};
 const subs=new Set(),cl=x=>x===undefined?x:JSON.parse(JSON.stringify(x)),isO=o=>o&&typeof o=='object'&&!Array.isArray(o);
 const merge=(a,b)=>{const o={...a};for(const k in b)o[k]=isO(b[k])&&isO(o[k])?merge(o[k],b[k]):b[k];return o};
 const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch{throw{code:'quota_exceeded'}}setTimeout(()=>subs.forEach(f=>f()),0)};
-const NEWS={};
+const NEWS={};plan();
 const at=p=>p.startsWith('news/')?NEWS[p.slice(5)]:D[p];
 const snap=p=>({id:p.split('/').pop(),exists:at(p)!==undefined,data:()=>cl(at(p)),metadata:{fromCache:false}});
 const listen=f=>{subs.add(f);setTimeout(f,0);return()=>subs.delete(f)};
@@ -19,10 +34,10 @@ const save=async({filename,data})=>{const f=new File([data],filename,{type:'appl
  if(navigator.canShare?.({files:[f]})&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({files:[f]})}catch(e){throw{code:e?.name=='AbortError'?'cancelled':'failed'}}}
  else{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}};
 const apply=t=>{const i=t.indexOf('{'),o=JSON.parse(t.slice(i,t.lastIndexOf('}')+1));if(!isO(o)||!isO(o.settings))throw 0;try{localStorage.setItem(KEY+'-before',JSON.stringify(D))}catch{}
- D[U+'/settings']=o.settings;for(const c of ['days','months','money','weeks','events'])for(const k in o[c]||{})if(/^[\w-]+$/.test(k)&&isO(o[c][k]))D[U+'/lists/'+c+'/'+k]=o[c][k];keep()};
+ D[U+'/settings']=o.settings;for(const c of ['days','months','money','weeks','events'])for(const k in o[c]||{})if(/^[\w-]+$/.test(k)&&isO(o[c][k]))D[U+'/lists/'+c+'/'+k]=o[c][k];plan();keep()};
 const pick=()=>new Promise((ok,no)=>{const i=document.createElement('input');i.type='file';i.accept='.json,.txt,application/json,text/plain';i.style.display='none';document.body.append(i);i.onchange=async()=>{try{apply(await i.files[0].text());ok()}catch{no()}finally{i.remove()}};i.oncancel=()=>i.remove();i.click()});
 const askCopy=(h,last)=>sheet(h+'<textarea rows="4" aria-label="Paste your copy here" placeholder="Hold here, then tap Paste" hidden></textarea><p class="mute" role="status"></p>',[['Paste my copy',true,async(w,c)=>{const b=c.querySelector('textarea'),m=c.querySelector('[role=status]');let t=b.value.trim();if(!t&&b.hidden)try{t=(await navigator.clipboard.readText()).trim()}catch{}
- if(t)try{apply(t);return location.reload()}catch{m.textContent='That is not a full One Percent copy. Copy all of it, then paste it in the box.'}else m.textContent='Hold inside the box and tap Paste. Then tap Paste my copy again.';b.hidden=false;b.focus()}],
+ if(t)try{apply(t);return location.reload()}catch{{const half=/^[`\sa-z]*\{\s*"settings"/.test(t);m.textContent=half?'The end of the text is missing. Copy the whole box again, then paste it here.':'That is not a One Percent copy. Copy the box from the Claude chat, then paste it here.';b.value=''}}else m.textContent='Hold inside the box and tap Paste. Then tap Load it.';b.hidden=false;b.focus();w.querySelector('.main').textContent='Load it'}],
  ['Choose a file',false,(w,c)=>pick().then(()=>location.reload()).catch(()=>c.querySelector('[role=status]').textContent='That file is not a One Percent copy.')],[last,false,w=>w.remove()]]);
 
 /* food you can type: kcal and protein for one piece, bowl, glass or plate, and its rough weight in grams. Estimates only. */
