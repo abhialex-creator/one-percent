@@ -1,5 +1,5 @@
 /* opens without internet: saved files first, a fresh copy in the background */
-const V='op-6fdcb0dc62',CORE=["./", "app.css", "local.js", "app.js", "food.json", "path.json", "verses.json", "manifest.webmanifest", "icons/180.png", "icons/192.png", "fonts/sora-400.woff2", "fonts/sora-500.woff2", "fonts/sora-600.woff2"];
+const V='op-e6974769b0',CORE=["./", "app.css", "local.js", "app.js", "food.json", "path.json", "verses.json", "manifest.webmanifest", "icons/180.png", "icons/192.png", "fonts/ns-400.woff2", "fonts/ns-500.woff2", "fonts/ns-600.woff2", "fonts/ns-700.woff2"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V&&x!='op-books').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;

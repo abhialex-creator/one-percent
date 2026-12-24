@@ -6,7 +6,7 @@
 <title>One Percent</title>
 <meta name="description" content="A private daily habit, health, money and Bible planner for 2027.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#050506">
+<meta name="theme-color" content="#0c0d12">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -15,18 +15,18 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/180.png">
 <link rel="icon" href="icons/192.png">
-<style>body{margin:0;background:#050506;color:#f5f3f1;font-family:Sora,system-ui,sans-serif}</style>
+<style>body{margin:0;background:#0c0d12;color:#f3f4f7;font-family:"Noto Sans",system-ui,sans-serif}</style>
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="iri" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8ea4ff"/><stop offset=".5" stop-color="#86dccd"/><stop offset="1" stop-color="#ff9e78"/></linearGradient></defs></svg>
 <nav id="top" aria-label="Pages"><b aria-hidden="true">1%</b><div id="tabs"></div></nav>
 <p id="msg" role="status" hidden></p>
-<main id="app"><section class="band"><div class="wrap"><h1>Opening your year</h1><p class="mute" style="margin-top:12px">Getting your ticks, plan and today's news.</p></div></section></main>
+<main id="app"><div class="wrap"><p class="mute">Opening</p></div></main>
 <div id="more" hidden><div></div></div>
+<div id="info" role="dialog" aria-label="What this page means" hidden><div></div></div>
 <nav id="bot" aria-label="Main pages"></nav>
 <div id="toast" role="status" hidden></div>
-<div id="talk" hidden><div id="said" aria-live="polite" hidden></div><form id="talkF" autocomplete="off"><input id="tq" placeholder="Talk to me…" aria-label="Tell the app what you did, or ask it something"><button type="button" class="mic" data-mic="tq" aria-label="Speak" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 10v4M10 6v12M15 3v18M20 9v6"/></svg></button><button class="go" aria-label="Send"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></form></div>
+<div id="talk" hidden><div id="said" aria-live="polite" hidden></div><form id="talkF" autocomplete="off"><input id="tq" placeholder="2 eggs, 8,000 steps…" aria-label="Tell the app what you did, or ask it something"><button type="button" class="mic" data-mic="tq" aria-label="Speak" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 10v4M10 6v12M15 3v18M20 9v6"/></svg></button><button class="go" aria-label="Send"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></form></div>
 <div id="cover" aria-hidden="true"></div>
 <script src="local.js"></script>
 <script src="app.js"></script>
