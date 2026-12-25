@@ -111,6 +111,56 @@
   ],
   "latest": [
    {
+    "at": "2026-12-25T19:26:00Z",
+    "d": "Putin said Russia had received no other requests beyond the three short truces he agreed with President Trump. This first one was due to end late on Friday, and the next is set for 31 December.",
+    "s": "world",
+    "src": "RFE/RL",
+    "t": "Kremlin shows no sign of extending the Christmas truce",
+    "url": "https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html",
+    "when": "25 Dec",
+    "why": "without an extension, fighting can start again before the next truce."
+   },
+   {
+    "at": "2026-12-25T19:26:00Z",
+    "d": "The court used its powers under Article 142 to appoint a woman from a Scheduled Caste. This article lets it pass any order it needs to do full justice in a case.",
+    "s": "india",
+    "src": "The Daily Jagran",
+    "t": "Supreme Court uses special powers to appoint a Delhi district judge",
+    "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-26-2026-check-top-national-international-and-sports-news-here-10341324",
+    "when": "25 Dec",
+    "why": "Article 142 comes up often in Indian news, so it is worth knowing."
+   },
+   {
+    "at": "2026-12-25T19:26:00Z",
+    "d": "The money is meant mainly for drones and stealth strike weapons. No earlier defence budget there has been this large.",
+    "s": "world",
+    "src": "The Daily Jagran",
+    "t": "Japan clears a record defence budget of $82.8 billion",
+    "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-26-2026-check-top-national-international-and-sports-news-here-10341324",
+    "when": "25 Dec",
+    "why": "Japan is a close partner of India, so its defence choices matter in this region."
+   },
+   {
+    "at": "2026-12-25T19:26:00Z",
+    "d": "The J-10CE is the export version of a fighter plane made in China. The report does not say how many jets are in the deal or what they cost.",
+    "s": "world",
+    "src": "The Daily Jagran",
+    "t": "Bangladesh signs a deal to buy Chinese fighter jets",
+    "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-26-2026-check-top-national-international-and-sports-news-here-10341324",
+    "when": "25 Dec",
+    "why": "Bangladesh shares a long border with India, so its defence deals are watched closely here."
+   },
+   {
+    "at": "2026-12-25T19:26:00Z",
+    "d": "Indian archers won 19 medals at the Asian Youth Archery Championships, 10 of them gold. It is the first time India has finished first in the medal table there.",
+    "s": "india",
+    "src": "The Daily Jagran",
+    "t": "India tops Asian youth archery medal table for first time",
+    "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-26-2026-check-top-national-international-and-sports-news-here-10341324",
+    "when": "25 Dec",
+    "why": ""
+   },
+   {
     "at": "2026-12-25T13:25:00Z",
     "d": "On Wednesday Sam Altman said AI now beats people in some key areas, and asked for a federal agency to watch the few companies building the strongest systems. He also said OpenAI has slowed its own progress a lot to work on safety.",
     "s": "ai",
@@ -205,7 +255,7 @@
     "why": "Comments are open until 31 January 2027."
    }
   ],
-  "up": "2026-12-25T13:25:00Z"
+  "up": "2026-12-25T19:26:00Z"
  },
  {
   "at": "2026-12-24T10:50:00Z",
