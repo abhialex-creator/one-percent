@@ -1,5 +1,5 @@
 /* opens without internet: saved files first, a fresh copy in the background */
-const V='op-1d501fe153',CORE=["./", "app-633eca4b.css", "local-4b6be6ec.js", "app-8f051943.js", "food.json", "path.json", "verses.json", "manifest.webmanifest", "icons/edge-180.png", "icons/edge-192.png", "fonts/sans.woff2", "fonts/sans-ext.woff2", "fonts/serif.woff2", "fonts/serif-ext.woff2"];
+const V='op-a91f1788f5',CORE=["./", "app-e90fdca0.css", "local-4b6be6ec.js", "app-5eb3b010.js", "food.json", "path.json", "verses.json", "manifest.webmanifest", "icons/edge-180.png", "icons/edge-192.png", "fonts/sans.woff2", "fonts/sans-ext.woff2", "fonts/serif.woff2", "fonts/serif-ext.woff2"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V&&x!='op-books').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;
