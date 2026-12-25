@@ -1,0 +1,31 @@
+# Knocks on the owner's phone at the times they picked in the app. It does nothing until the secret PUSH is added.
+name: Reminders
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: remind
+jobs:
+  knock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: .github
+      - uses: actions/cache/restore@v6
+        with:
+          path: state.json
+          key: remind-${{ github.run_id }}
+          restore-keys: remind-
+      - id: knock
+        run: node .github/nudge.mjs
+        env:
+          PUSH: ${{ secrets.PUSH }}
+      - if: always() && steps.knock.outputs.changed == '1'
+        uses: actions/cache/save@v6
+        with:
+          path: state.json
+          key: remind-${{ github.run_id }}

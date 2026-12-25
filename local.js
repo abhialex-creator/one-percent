@@ -185,6 +185,7 @@ const talk=(now,q)=>{const s=' '+q.toLowerCase().replace(/(\d),(\d{3})/g,'$1$2')
   else r.reply='I can answer about your food, steps, workout, reading and what is left today. For anything bigger, ask in the Claude app.';return r}
  if(/\b(will|going to|gonna|plan to|want to|tomorrow|later)\b/.test(s)){r.reply='Sounds like a plan, so I have not logged it yet. Tell me when it is done, or start with "remind me to" to make it a task.';return r}
  const no=/\b(didn't|did not|haven't|have not|skipped|missed|couldn't|not)\b/.test(s);let f=s;
+ if(!no&&((m=/\b(?:spent|paid|bought)\b(.*)/.exec(s))||/₹|\brs\.?\s*\d|\brupees\b/.test(s))&&/\d/.test(s)){r.spent=(m?m[1]:s).trim();r.reply='Saved in Money.';return r}
  if((m=/(\d+(?:\.\d+)?)\s*(k)?\s*(?:steps|step)\b/.exec(f))){r.steps=Math.round(+m[1]*(m[2]?1000:1));f=f.replace(m[0],' ')}
  if((m=/(\d+(?:\.\d+)?|a|an|one|two|three|four|five|six|seven|eight|half)?\s*(?:more )?(glass(?:es)?|cups?|bottles?|litres?|liters?|l|ml)\s*(?:of )?water\b/.exec(f))){const n=m[1]?WN[m[1]]??+m[1]:1,w=/^l/.test(m[2])?n*4:/^ml/.test(m[2])?n/250:/^b/.test(m[2])?n*4:n;r.water=Math.min(20,Math.round((now.water||0)+w));f=f.replace(m[0],' ')}else if(/\b(drank|had|drink)\b.*\bwater\b/.test(f)&&!/coconut/.test(f)){r.water=(now.water||0)+1;f=f.replace(/\bwater\b/,' ')}
  if((m=/(\d{2,3}(?:\.\d+)?)\s*(?:kg|kgs|kilos?)\b/.exec(f))&&(/\b(weigh\w*|weight|scale|i am|i'm|im)\b/.test(f)||!f.replace(m[0],'').trim())){r.weight=+m[1];f=f.replace(m[0],' ')}
@@ -194,8 +195,17 @@ const talk=(now,q)=>{const s=' '+q.toLowerCase().replace(/(\d),(\d{3})/g,'$1$2')
  if(!any)r.reply=no?'Okay, nothing logged. Tomorrow is a fresh start.':'I did not catch that. Try "2 eggs and 2 rotis", "8,000 steps", "3 glasses of water", "78.4 kg", "gym done" or "remind me to call the bank".';
  else if(r.eat.length){const p=r.eat.reduce((a,x)=>a+x.p,0);r.reply=left-p>0?`Logged. ${left-p} g protein to go.`:'Logged. That is your protein for today.'}
  else r.reply='Logged. Nice work.';return r};
+/* reminders: this phone makes its own keys. What is left today is read here, on the phone, when a knock comes */
+const PK='op-push',b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),mine=()=>{try{return JSON.parse(localStorage.getItem(PK)||'null')}catch{return null}};
+const store=v=>new Promise(ok=>{try{const r=indexedDB.open('op',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onerror=()=>ok();r.onsuccess=()=>{const t=r.result.transaction('kv','readwrite');t.objectStore('kv').put(v,'b');t.oncomplete=t.onerror=()=>{r.result.close();ok()}}}catch{ok()}});
+const push={state(){if(!('serviceWorker'in navigator)||!('PushManager'in window)||!('Notification'in window))return'none';return Notification.permission=='denied'?'blocked':Notification.permission=='granted'&&mine()?'on':'ask'},
+ async on(){try{if(await Notification.requestPermission()!='granted')return'Notifications were not allowed.';const k=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']),p=await crypto.subtle.exportKey('raw',k.publicKey),j=await crypto.subtle.exportKey('jwk',k.privateKey),reg=await navigator.serviceWorker.ready;await(await reg.pushManager.getSubscription())?.unsubscribe();const s=(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:new Uint8Array(p)})).toJSON();localStorage.setItem(PK,JSON.stringify({e:s.endpoint,k:s.keys.p256dh,a:s.keys.auth,p:b64(p),d:j.d}));reg.active?.postMessage('tell');return'Allowed. Now do the three steps below.'}catch{return'That did not work. Close the app, open it from the icon and try again.'}},
+ async test(){try{(await navigator.serviceWorker.ready).active.postMessage('tell');return'Sent. Look at the top of your phone.'}catch{return'That did not work. Try again.'}},
+ code:t=>btoa(JSON.stringify({...mine(),t,z:-new Date().getTimezoneOffset()})),mirror:o=>store(o)};
+/* iPhone can end a subscription by itself; then the app offers to turn it on again */
+if('serviceWorker'in navigator){navigator.serviceWorker.ready.then(async r=>{const m=mine();if(m&&r.pushManager&&(await r.pushManager.getSubscription())?.endpoint!=m.e){localStorage.removeItem(PK);subs.forEach(f=>f())}}).catch(()=>{});navigator.serviceWorker.addEventListener('message',e=>{if(e.data?.go)location.hash=e.data.go})}
 const sample={json:async()=>{throw 0},limits:async()=>({webSearch:false})};
-window.LOCAL={talk:async(n,q)=>talk(n,q),food:async q=>{const f=food(q);if(!f.length)throw{code:'nofood'};return f},ask:()=>askCopy('<h2>Load a copy</h2><p>This replaces your settings here and adds the saved days.</p>','Cancel'),empty:()=>!Object.keys(D).length};
+window.LOCAL={push,talk:async(n,q)=>talk(n,q),food:async q=>{const f=food(q);if(!f.length)throw{code:'nofood'};return f},ask:()=>askCopy('<h2>Load a copy</h2><p>This replaces your settings here and adds the saved days.</p>','Cancel'),empty:()=>!Object.keys(D).length};
 window.claude={use:async n=>({db:{doc,collection},user:{id:async()=>'me'},sample,downloads:{save}}[n]??null)};
 navigator.storage?.persist?.().catch(()=>{});
 if('serviceWorker'in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
