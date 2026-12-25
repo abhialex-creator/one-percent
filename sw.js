@@ -1,5 +1,5 @@
 /* opens without internet: saved files first, a fresh copy in the background */
-const V='op-daf396475e',CORE=["./", "app.css", "local.js", "app.js", "food.json", "path.json", "verses.json", "manifest.webmanifest", "icons/180.png", "icons/192.png", "fonts/sans.woff2", "fonts/sans-ext.woff2", "fonts/serif.woff2", "fonts/serif-ext.woff2"];
+const V='op-5c1c080246',CORE=["./", "app.css", "local.js", "app.js", "food.json", "path.json", "verses.json", "manifest.webmanifest", "icons/one-180.png", "icons/one-192.png", "fonts/sans.woff2", "fonts/sans-ext.woff2", "fonts/serif.woff2", "fonts/serif-ext.woff2"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V&&x!='op-books').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;
@@ -19,7 +19,7 @@ const words=(b,now)=>{if(!b?.hab)return{title:'One Percent',body:'Open the app a
  const title=h<=3?`${L.length} left, ${h<1?'less than an hour':many(Math.floor(h),'hour')} to go`:!done.length?`${hi}${n} to go today`:`${L.length} of ${n} still open`;
  return{title,body:[say,h<=3?'':x.ev,b.warn?.[0]].filter(Boolean).join('\n').slice(0,230),go:h<=3||!done.length?PAGE[L[0][0]]||'today':'today',left:L.length}};
 const tell=async()=>{let m;try{m=words(await read(),new Date())}catch{m={title:'One Percent',body:'Open the app and see what is left today.',go:'today',left:0}}
- await self.registration.showNotification(m.title,{body:m.body,tag:'op',renotify:true,icon:'icons/192.png',data:{go:m.go}});try{await(m.left?self.navigator.setAppBadge?.(m.left):self.navigator.clearAppBadge?.())}catch{}};
+ await self.registration.showNotification(m.title,{body:m.body,tag:'op',renotify:true,icon:'icons/one-192.png',data:{go:m.go}});try{await(m.left?self.navigator.setAppBadge?.(m.left):self.navigator.clearAppBadge?.())}catch{}};
 self.addEventListener('push',e=>e.waitUntil(tell()));
 self.addEventListener('message',e=>{if(e.data=='tell')e.waitUntil(tell())});
 self.addEventListener('notificationclick',e=>{e.notification.close();const go=e.notification.data?.go||'today';e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>{const c=l[0];if(c){c.postMessage({go});return c.focus()}return self.clients.openWindow('./#'+go)}))});
