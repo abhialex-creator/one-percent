@@ -1,5 +1,160 @@
 [
  {
+  "at": "2026-12-25T07:21:00Z",
+  "date": "2026-12-25",
+  "headline": "New KYC rules are live: check your mutual fund status today",
+  "items": [
+   {
+    "d": "Each detail in your KYC record is now marked validated or not validated. Existing investors need not redo KYC, but only the Validated status lets you invest with any fund house without new papers.",
+    "must": true,
+    "s": "money",
+    "src": "Upstox",
+    "t": "SEBI's new KYC rules are live for mutual fund investors",
+    "url": "https://upstox.com/news/personal-finance/investing/sebi-kyc-rule-change-from-december-24-how-to-check-if-your-status-is-validated-registered-or-on-hold/article-205469/",
+    "when": "24 Dec",
+    "why": "look up your status with your PAN on your fund house's site or the CVL KRA site; On-Hold means something needs fixing."
+   },
+   {
+    "d": "Ask Claude to send a file to a connected app that supports files, or to save one from it. It is on for Pro, Max and Ultra, while Team and Enterprise owners must switch it on.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "Claude can now move files to and from your apps",
+    "url": "https://claude.com/changelog/files-now-work-with-connectors",
+    "when": "18 Dec",
+    "why": "ask it to save a finished report straight to your cloud storage; it checks with you before the first file goes to each app."
+   },
+   {
+    "d": "Researchers studied more than 1,000 real customer service interactions from two companies. When staff used exact words, such as shirt instead of that, both satisfaction and purchases went up.",
+    "must": true,
+    "s": "work",
+    "src": "Schulich School of Business",
+    "t": "Specific words make customers happier than vague ones",
+    "url": "https://schulich.yorku.ca/news/the-secret-to-superior-customer-service-be-concrete/",
+    "when": "a study from 2021",
+    "why": "in today's replies, name the exact page, button or report instead of writing it or the issue."
+   },
+   {
+    "d": "President Trump's memo asks for a report in 45 days, and for ideas within 90 days to limit offshoring by government contractors. No limits on private companies have been announced.",
+    "must": true,
+    "s": "world",
+    "src": "Business Standard",
+    "t": "US orders a review of office jobs moved overseas",
+    "url": "https://www.business-standard.com/economy/news/donald-trump-offshoring-review-us-white-collar-jobs-gccs-india-impact-126122500115_1.html",
+    "when": "24 Dec",
+    "why": "over half of India's software services exports go to the US, so any later rule could reach tech jobs here."
+   },
+   {
+    "d": "The IT ministry's draft paper covers deepfakes, impersonation, child safety and a way to opt out of recommended feeds. Nothing is decided yet, and comments are open until 31 January 2027.",
+    "must": true,
+    "s": "india",
+    "src": "Elets eGov",
+    "t": "India asks the public to comment on online safety plan",
+    "url": "https://egov.eletsonline.com/2026/12/meity-online-safety-consultation-paper/",
+    "when": "24 Dec",
+    "why": "anyone can send views to onlinesafety@gov.in or through the MyGov site."
+   },
+   {
+    "d": "During browser tasks, Claude can sign in to sites where you saved a login; this is in beta. PINs and API keys can now go into a secure form instead of the chat.",
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "Claude's browser can now use logins you have saved",
+    "url": "https://claude.com/changelog",
+    "when": "18 Dec",
+    "why": "it helps you keep passwords and keys out of the chat window."
+   },
+   {
+    "d": "In a test, researchers spotted the key decisions correctly only 51% of the time. The agent, Codex, told them about fewer than half of its choices.",
+    "s": "ai",
+    "src": "MarketingProfs",
+    "t": "OpenAI's own staff often miss what its coding agent decided",
+    "url": "https://www.marketingprofs.com/opinions/2026/56528/ai-update-december-24-2026-ai-news-and-views-from-the-past-week",
+    "when": "18 Dec",
+    "why": "ask any agent you build to list its choices at the end; today's practice below shows how."
+   },
+   {
+    "d": "Gemini Live 1 is made for building voice agents that serve real users. It has more than 2,000 voices and is open to developers in Google AI Studio.",
+    "s": "ai",
+    "src": "MarketingProfs",
+    "t": "Google launches a voice agent model for over 70 languages",
+    "url": "https://www.marketingprofs.com/opinions/2026/56528/ai-update-december-24-2026-ai-news-and-views-from-the-past-week",
+    "when": "18 to 24 Dec",
+    "why": "phone support is one clear use, so it is a name worth knowing."
+   },
+   {
+    "d": "The yearly rural job guarantee there rises from 125 to 175 days for this financial year. The Rural Development Ministry added the days under the Viksit Bharat-G RAM G Act.",
+    "s": "india",
+    "src": "The Hindu digest on The Reader",
+    "t": "Drought-hit villages in five states get 50 more work days",
+    "url": "https://thereader.ai/news/technology/the-hindu-morning-digest-december-25-2026-6b2dcd73515c0f0a72871b84",
+    "when": "25 Dec",
+    "why": ""
+   },
+   {
+    "d": "Reports put storage at about 54% to 55.5% of capacity, with the south lowest at roughly 35% to 37%. One count says the national level is 33% below last year.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "India's big reservoirs hold far less water than last year",
+    "url": "https://indianopinion.org/today-in-india-25-december-2026",
+    "when": "24 Dec",
+    "why": "low water can hurt crops, and that can push up food prices."
+   },
+   {
+    "d": "Iran's army says 11 ships hit mines there in two days. Brent oil still slipped about 0.6% on Thursday, to around $88 a barrel.",
+    "s": "world",
+    "src": "Newsquawk",
+    "t": "Iran says more tankers hit mines near the Strait of Hormuz",
+    "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026",
+    "when": "24 Dec",
+    "why": "India imports most of its oil, so trouble there can reach fuel prices here."
+   }
+  ],
+  "learn": {
+   "prompt": "I am learning to build AI agents. Read the support case I paste below, find the most likely cause and draft a short reply to the customer. Then add a decision log as a table: each choice you made, your reason, what you were unsure about, and how sure you are from 1 to 5. End by telling me the one choice I should check first. If I have not pasted a case yet, ask me for it.",
+   "steps": [
+    "Pick one old, closed support case and remove names, emails and other private details.",
+    "Paste the prompt below into Claude, then paste the case under it.",
+    "Read the log and find the choice Claude was least sure about.",
+    "Check that one choice yourself against what really happened.",
+    "If the log helped, add the same request to one agent you already use."
+   ],
+   "t": "make Claude keep a decision log",
+   "why": "An agent makes many small choices that you never see. A short log shows you where to check its work first."
+  },
+  "quiz": [
+   {
+    "a": 2,
+    "o": [
+     "On-Hold",
+     "Registered",
+     "Validated"
+    ],
+    "q": "Which KYC status lets you invest with any fund house without new papers?",
+    "why": "Registered may still need fresh papers for a new fund house."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Specific words",
+     "Formal words",
+     "Cheerful words"
+    ],
+    "q": "Which kind of words made customers more satisfied in the study?",
+    "why": "Exact words show the customer that you are paying attention."
+   },
+   {
+    "a": 1,
+    "o": [
+     "A law already in force",
+     "A draft open for comments",
+     "A plan that was dropped"
+    ],
+    "q": "What is India's online safety paper right now?",
+    "why": "Comments are open until 31 January 2027."
+   }
+  ]
+ },
+ {
   "at": "2026-12-24T10:50:00Z",
   "date": "2026-12-24",
   "headline": "Opus 5.6 is out, and what really keeps customers loyal",
