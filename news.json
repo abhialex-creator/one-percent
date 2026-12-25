@@ -109,6 +109,58 @@
     "why": "India imports most of its oil, so trouble there can reach fuel prices here."
    }
   ],
+  "latest": [
+   {
+    "at": "2026-12-25T13:25:00Z",
+    "d": "On Wednesday Sam Altman said AI now beats people in some key areas, and asked for a federal agency to watch the few companies building the strongest systems. He also said OpenAI has slowed its own progress a lot to work on safety.",
+    "s": "ai",
+    "src": "Gulf News (AP)",
+    "t": "OpenAI's chief asks the US for an AI watchdog",
+    "url": "https://gulfnews.com/world/americas/sam-altman-says-ai-models-are-surpassing-humans-seeks-federal-oversight-1.500795541",
+    "when": "25 Dec",
+    "why": "new rules like this could affect how fast stronger AI tools reach you."
+   },
+   {
+    "at": "2026-12-25T13:25:00Z",
+    "d": "The UK, France, Germany and others back the idea, but Moscow had not replied by midday Friday in Europe. The truce is due to end late on Friday, and each side says the other has broken it.",
+    "s": "world",
+    "src": "Euronews",
+    "t": "Ukraine asks to extend the Christmas truce by two weeks",
+    "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+    "when": "25 Dec",
+    "why": "even without a deal, two more short truces are planned for New Year and Orthodox Christmas."
+   },
+   {
+    "at": "2026-12-25T13:25:00Z",
+    "d": "Reports say her party is preparing for her to go back within days, though no date is final. An aide to Bangladesh's prime minister says someone convicted by a court cannot get the travel papers.",
+    "s": "world",
+    "src": "Outlook India",
+    "t": "Bangladesh says Sheikh Hasina cannot return without valid papers",
+    "url": "https://www.outlookindia.com/national/breaking-news-live-updates-parliament-winter-session-kashmir-snowfall-weather-today-up-election-2027-dec-25-christmas",
+    "when": "25 Dec",
+    "why": "she has been living in India, so this touches ties between the two countries."
+   },
+   {
+    "at": "2026-12-25T13:25:00Z",
+    "d": "The airport called off every flight for 25 December because of snowfall. Passengers were told to contact their airlines about new dates and refunds.",
+    "s": "india",
+    "src": "Outlook India",
+    "t": "Snow cancels all flights at Srinagar airport on Christmas Day",
+    "url": "https://www.outlookindia.com/national/breaking-news-live-updates-parliament-winter-session-kashmir-snowfall-weather-today-up-election-2027-dec-25-christmas",
+    "when": "25 Dec",
+    "why": "if anyone you know is flying there, ask them to check with the airline before leaving home."
+   },
+   {
+    "at": "2026-12-25T13:25:00Z",
+    "d": "The sixth National Conference of Chief Secretaries, the officials who head each state's administration, is on 26 and 27 December. The themes are development by 2047, mining, technology in government, and long projects such as roads and railways.",
+    "s": "india",
+    "src": "Outlook India",
+    "t": "PM Modi to meet states' top officials this weekend",
+    "url": "https://www.outlookindia.com/national/breaking-news-live-updates-parliament-winter-session-kashmir-snowfall-weather-today-up-election-2027-dec-25-christmas",
+    "when": "25 Dec",
+    "why": "ideas agreed here can shape how states use technology in public services."
+   }
+  ],
   "learn": {
    "prompt": "I am learning to build AI agents. Read the support case I paste below, find the most likely cause and draft a short reply to the customer. Then add a decision log as a table: each choice you made, your reason, what you were unsure about, and how sure you are from 1 to 5. End by telling me the one choice I should check first. If I have not pasted a case yet, ask me for it.",
    "steps": [
@@ -152,7 +204,8 @@
     "q": "What is India's online safety paper right now?",
     "why": "Comments are open until 31 January 2027."
    }
-  ]
+  ],
+  "up": "2026-12-25T13:25:00Z"
  },
  {
   "at": "2026-12-24T10:50:00Z",
