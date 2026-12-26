@@ -1,5 +1,173 @@
 [
  {
+  "at": "2026-12-26T07:22:00Z",
+  "date": "2026-12-26",
+  "headline": "New bank fraud rules start on 1 January: save 1930 today",
+  "items": [
+   {
+    "d": "Under RBI's new rules, people who lose up to ₹50,000 in some digital frauds may get back 85% of the loss or ₹25,000, whichever is lower. They must tell their bank and the cybercrime portal or helpline 1930 within five days.",
+    "must": true,
+    "s": "india",
+    "src": "Outlook Money",
+    "t": "New bank fraud rules start on 1 January",
+    "url": "https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about",
+    "when": "21 Dec",
+    "why": "save 1930 in your phone now; banks may also stop SMS alerts for payments of ₹500 or less, so check small ones in your app."
+   },
+   {
+    "d": "A professor studied videos of airline staff helping customers, and found that long apologies made staff worse at fixing the problem. In a separate test, people were happier when they got three options instead of one.",
+    "must": true,
+    "s": "work",
+    "src": "The Conversation",
+    "t": "Upset customers want choices, not long apologies",
+    "url": "https://theconversation.com/customer-service-staff-need-to-be-problem-solving-not-apologising-91646",
+    "when": "a study from 2018",
+    "why": "in your next hard reply, say sorry once, then give two or three real ways forward."
+   },
+   {
+    "d": "On the newest models, press Shift with the up or down arrow to choose how much effort Claude puts in. Opus 5.6 and Sonnet 5.6 now start at medium.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude Code changelog",
+    "t": "Claude Code gets a quick key to set effort",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "when": "21 Dec",
+    "why": "keep medium for everyday jobs, and raise it when a case or a build is hard."
+   },
+   {
+    "d": "From 1 January, banks must get your clear consent before they sell you a mutual fund or insurance. They must also tell you the charges, the risks and the conditions.",
+    "must": true,
+    "s": "money",
+    "src": "Outlook Money",
+    "t": "Banks will need your clear yes before selling you funds",
+    "url": "https://www.outlookmoney.com/news/january-2027-money-changes-new-upi-rbi-credit-card-and-income-tax-rules-to-know-about",
+    "when": "21 Dec",
+    "why": "if a bank offers you a fund, ask to see its charges and risks in writing before you agree."
+   },
+   {
+    "d": "The US president told NBC News that he would work out over the next couple of weeks whether force is needed. Cuba's president says his country is at high combat readiness, and the UN chief has asked for a peaceful answer.",
+    "must": true,
+    "s": "world",
+    "src": "Al Arabiya (AFP)",
+    "t": "Trump to decide on military action in Cuba within weeks",
+    "url": "https://english.alarabiya.net/News/world/2026/12/25/trump-says-he-will-decide-on-military-action-against-cuba-in-next-couple-of-weeks-",
+    "when": "25 Dec",
+    "why": ""
+   },
+   {
+    "d": "The Hindu reports on a crime called LLMjacking, where hackers take over a company's access to AI. The firms are left with cloud bills that run into crores of rupees.",
+    "s": "ai",
+    "src": "NEXT IAS on The Hindu",
+    "t": "Hackers steal AI access and leave firms with huge bills",
+    "url": "https://www.nextias.com/ca/headlines-of-the-day/26-12-2026/91680",
+    "when": "26 Dec",
+    "why": "never put an API key in a chat, a screenshot or a public GitHub file."
+   },
+   {
+    "d": "Since version 2.1.347, it will not run a delete command on your home folder, the whole disk or a top-level system folder. This works on Mac, Linux and WSL, which is Linux inside Windows.",
+    "s": "claude",
+    "src": "AI Parabellum",
+    "t": "Claude Code now refuses to delete your home folder",
+    "url": "https://aiparabellum.com/whats-new-in-claude-code-dec-14-20/",
+    "when": "14 Dec",
+    "why": "a hard stop on dangerous actions is a good rule to copy in any agent you build."
+   },
+   {
+    "d": "Describe an object and Claude makes a 3D model that you can refine, test and build. The feature is called Claude 3D Builds and is in beta.",
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "Claude can now design 3D models from a description",
+    "url": "https://claude.com/changelog",
+    "when": "21 Dec",
+    "why": ""
+   },
+   {
+    "d": "The Hindu reports that the former prime minister may enter by land that day. Bangladesh has said she cannot come back without valid travel papers.",
+    "s": "world",
+    "src": "NEXT IAS on The Hindu",
+    "t": "Sheikh Hasina names 28 December for her return to Bangladesh",
+    "url": "https://www.nextias.com/ca/headlines-of-the-day/26-12-2026/91680",
+    "when": "26 Dec",
+    "why": "she has been living in India, so this touches ties between the two countries."
+   },
+   {
+    "d": "Delhi airport had 70 cancelled flights on 24 December, and 67 trains in the city ran late. On Christmas Day, fog delayed at least nine trains and cancelled three at Ludhiana.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Fog hits flights and trains across north India",
+    "url": "https://indianopinion.org/today-in-india-26-december-2026",
+    "when": "24 to 25 Dec",
+    "why": "if you or your family travel in the north this week, check the flight or train before leaving home."
+   },
+   {
+    "d": "Sarvam AI lost ₹366.05 crore in the financial year 2025-26, more than the year before. Its costs went up sharply.",
+    "s": "money",
+    "src": "Indian Opinion",
+    "t": "Indian AI firm Sarvam's loss grows to ₹366 crore",
+    "url": "https://indianopinion.org/today-in-india-26-december-2026",
+    "when": "26 Dec",
+    "why": ""
+   }
+  ],
+  "latest": [
+   {
+    "at": "2026-12-26T13:25:00Z",
+    "d": "Russian missiles hit Ukraine's capital early on Saturday, soon after the short truce ran out. The Kyiv Independent reports one death and 13 injured, and says energy sites were the target.",
+    "s": "world",
+    "src": "Kyiv Independent",
+    "t": "One killed, 13 hurt in Kyiv after the Christmas truce ends",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+    "when": "26 Dec",
+    "why": "it shows how quickly the fighting restarted, with the next short truce set for 31 December"
+   }
+  ],
+  "learn": {
+   "prompt": "Act as a tester for an AI agent that drafts replies to customer questions. First, ask me what the agent does and what instructions it follows. Then write five tricky test questions: one vague, one angry, one with a wrong fact in it, one that asks for something the agent must not do, and one with two problems at once. For each, list what a good answer must include. When I paste the agent's answers, mark each one pass or fail with a short reason. End with the one change to its instructions that would help most.",
+   "steps": [
+    "Pick one agent or saved prompt you already use for drafting replies.",
+    "Paste the prompt below into Claude and answer its first question.",
+    "Run the five test questions through your agent, one at a time.",
+    "Paste the answers back and see which ones pass or fail.",
+    "Make the one change Claude suggests, then run the failed case again."
+   ],
+   "t": "test an agent with five tricky cases",
+   "why": "An agent can look great on easy questions and fail on odd ones. Five hard cases show you where it breaks before a customer finds out."
+  },
+  "quiz": [
+   {
+    "a": 1,
+    "o": [
+     "Within three days",
+     "Within five days",
+     "Within ten days"
+    ],
+    "q": "Under the new RBI rules, how soon must you report a digital fraud?",
+    "why": "Tell your bank and the cybercrime portal or helpline 1930."
+   },
+   {
+    "a": 2,
+    "o": [
+     "A longer, warmer apology",
+     "Friendly small talk first",
+     "A choice of three options"
+    ],
+    "q": "In the airline study, what made customers happier?",
+    "why": "Having options gave people a sense of control."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Medium",
+     "Low",
+     "High"
+    ],
+    "q": "Which effort level do the new models start at in Claude Code?",
+    "why": "You can raise or lower it with Shift and the up or down arrow."
+   }
+  ],
+  "up": "2026-12-26T13:25:00Z"
+ },
+ {
   "at": "2026-12-25T07:21:00Z",
   "date": "2026-12-25",
   "headline": "New KYC rules are live: check your mutual fund status today",
