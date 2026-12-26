@@ -111,6 +111,56 @@
   ],
   "latest": [
    {
+    "at": "2026-12-26T01:25:00Z",
+    "d": "The 48-hour truce ran out at midnight, and explosions were heard in Ukraine's capital early on Saturday. The mayor told people to stay in shelters, and local media reported power cuts and water problems.",
+    "s": "world",
+    "src": "ABC News Australia",
+    "t": "Missiles hit Kyiv soon after the Christmas truce ends",
+    "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+    "when": "26 Dec",
+    "why": "two more short truces are planned, around New Year's Day and Orthodox Christmas."
+   },
+   {
+    "at": "2026-12-26T01:25:00Z",
+    "d": "The central government has announced a scheme called One Pensioner, One Portal. It is meant to join up pension services that now sit with different departments.",
+    "s": "india",
+    "src": "DD News",
+    "t": "Government announces a single portal for pensioners",
+    "url": "https://ddnews.gov.in/en/centre-announces-one-pensioner-one-portal-scheme-to-integrate-pension-services-across-departments/",
+    "when": "25 Dec",
+    "why": "good to know if someone in your family draws a government pension."
+   },
+   {
+    "at": "2026-12-26T01:25:00Z",
+    "d": "Srinagar airport has cancelled 18 flights for 26 December, run by Air India and Air India Express. Northern Railway has also cancelled 16 local trains between Banihal and Baramulla.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Snow in Kashmir cancels more flights and trains on Saturday",
+    "url": "https://indianopinion.org/today-in-india-26-december-2026",
+    "when": "26 Dec",
+    "why": "anyone travelling there should check with the airline or railway first."
+   },
+   {
+    "at": "2026-12-26T01:25:00Z",
+    "d": "He resigned on 24 December, and his last day at the drug maker is 31 March 2027. Co-chairman G.V. Prasad will run things until a new chief is chosen.",
+    "s": "money",
+    "src": "Indian Opinion",
+    "t": "Dr Reddy's chief executive Erez Israeli to leave in March",
+    "url": "https://indianopinion.org/today-in-india-26-december-2026",
+    "when": "24 Dec",
+    "why": ""
+   },
+   {
+    "at": "2026-12-26T01:25:00Z",
+    "d": "The defence research body DRDO has finished the trials in the Arabian Sea. The Indian-made craft steers itself and is built to stay out for a long time.",
+    "s": "india",
+    "src": "DD News",
+    "t": "India's own underwater drone passes its deep-dive trials",
+    "url": "https://ddnews.gov.in/en/drdo-successfully-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/",
+    "when": "25 Dec",
+    "why": ""
+   },
+   {
     "at": "2026-12-25T19:26:00Z",
     "d": "Putin said Russia had received no other requests beyond the three short truces he agreed with President Trump. This first one was due to end late on Friday, and the next is set for 31 December.",
     "s": "world",
@@ -255,7 +305,7 @@
     "why": "Comments are open until 31 January 2027."
    }
   ],
-  "up": "2026-12-25T19:26:00Z"
+  "up": "2026-12-26T01:25:00Z"
  },
  {
   "at": "2026-12-24T10:50:00Z",
