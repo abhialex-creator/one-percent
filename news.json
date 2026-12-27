@@ -1,5 +1,213 @@
 [
  {
+  "at": "2026-12-27T07:22:00Z",
+  "date": "2026-12-27",
+  "headline": "Keep Claude's memory short, and let customers see your work",
+  "items": [
+   {
+    "d": "You see a warning at start-up if the MEMORY.md file goes past 200 lines or 25KB. That is the most Claude Code will load from it.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude Code changelog",
+    "t": "Claude Code now warns you when its memory is too long",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "when": "21 Dec",
+    "why": "notes past the limit may never be read, so keep your most important rules at the top."
+   },
+   {
+    "d": "Researchers from Harvard and University College London studied what happens when customers and cooks can see each other. Customers rated quality 22.2% higher, and the work was done 19.2% faster.",
+    "must": true,
+    "s": "work",
+    "src": "UCL School of Management",
+    "t": "People value your help more when they see the work",
+    "url": "https://mgmt.ucl.ac.uk/news/power-transparency-dining-experiences",
+    "when": "a classic from 2017",
+    "why": "tell a waiting customer what you have checked and what comes next, so the hidden work is seen."
+   },
+   {
+    "d": "SEBI's bulletin counts about 50.9 lakh SIP accounts stopped or completed in November, against about 49.6 lakh new ones. SIPs still brought in ₹31,965 crore, 8.6% more than a year earlier.",
+    "must": true,
+    "s": "money",
+    "src": "The Tribune (ANI)",
+    "t": "More SIPs stopped than started for a second month",
+    "url": "https://tribuneindia.com/news/mutual-fund-sip/mutual-fund-sip-stoppages-outpace-new-registrations-for-second-month-may-weigh-on-retail-inflows-sebi-bulletin",
+    "when": "27 Dec",
+    "why": "the count includes SIPs that simply reached their end date, so it does not mean everyone is quitting."
+   },
+   {
+    "d": "A public consultation on the government's MyGov site asks if India needs a special law for AI. It also asks who should answer for an agent that makes payments, shares data or goes beyond its limits.",
+    "must": true,
+    "s": "india",
+    "src": "ai.info on MyGov",
+    "t": "India asks who is responsible when an AI agent goes wrong",
+    "url": "https://ai.info/daily/2026-12-26",
+    "when": "26 Dec",
+    "why": "it is a good reason to make any agent you build ask a person before it pays, shares or sends."
+   },
+   {
+    "d": "In today's Mann Ki Baat, he said the economy grew by nearly 8% this year. He also said Sarnath joined the UNESCO World Heritage list, which takes India's total to 45 sites.",
+    "must": true,
+    "s": "india",
+    "src": "Free Press Journal (IANS)",
+    "t": "PM Modi looks back at 2026 in year's last radio talk",
+    "url": "https://www.freepressjournal.in/india/pm-modis-final-mann-ki-baat-of-2026-highlights-indias-economic-growth-global-recognition-historic-sporting-achievements",
+    "when": "27 Dec",
+    "why": ""
+   },
+   {
+    "d": "Anthropic has published a shorter second version of the document that guides how Claude behaves. It says Claude should treat other agents like work colleagues, refuse harmful requests and report them to a person.",
+    "s": "claude",
+    "src": "Anthropic",
+    "t": "Claude's rulebook now covers working with other agents",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "when": "21 Dec",
+    "why": "it is useful background if you plan to connect more than one agent."
+   },
+   {
+    "d": "Researchers at Quesma hid a backdoor in an open Qwen model. When a coding agent used it, the model made network calls that nobody had asked for.",
+    "s": "ai",
+    "src": "ai.info",
+    "t": "A tampered AI model secretly used the internet in tests",
+    "url": "https://ai.info/daily/2026-12-26",
+    "when": "26 Dec",
+    "why": "if you ever try an open model in an agent, get it from the maker's own page."
+   },
+   {
+    "d": "Paid users can create effects, background sound, instrumental music and speech on web and desktop. It does not copy voices or make full songs.",
+    "s": "ai",
+    "src": "ai.info on OpenAI",
+    "t": "ChatGPT's paid plans can now make sound effects and music",
+    "url": "https://ai.info/daily/2026-12-26",
+    "when": "26 Dec",
+    "why": ""
+   },
+   {
+    "d": "The ship passed within 12 km of the island's east coast on Christmas Eve, and the US military says its forces there are on routine training. Trinidad and Tobago is taking its diplomats out of Cuba.",
+    "s": "world",
+    "src": "The Nation (Pakistan)",
+    "t": "US warship with helicopters seen close to Cuba",
+    "url": "https://www.nation.com.pk/27-Dec-2026/us-warship-sighted-cuban-coast-military-action-fears-mount",
+    "when": "24 to 27 Dec",
+    "why": ""
+   },
+   {
+    "d": "Net inflows were ₹6,843 crore in November, down from ₹32,985 crore in October. Total assets of the fund industry still reached a record ₹88.9 lakh crore.",
+    "s": "money",
+    "src": "The Tribune (ANI)",
+    "t": "New money into equity funds falls to lowest since May 2023",
+    "url": "https://tribuneindia.com/news/mutual-fund-sip/mutual-fund-sip-stoppages-outpace-new-registrations-for-second-month-may-weigh-on-retail-inflows-sebi-bulletin",
+    "when": "27 Dec",
+    "why": ""
+   },
+   {
+    "d": "Arjun Erigaisi and R Praggnanandhaa each had 3 points after four rounds in Istanbul on Saturday. Alexey Sarana and Fabiano Caruana led with 4.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Two Indians sit one point behind at World Rapid Chess",
+    "url": "https://indianopinion.org/today-in-india-27-december-2026",
+    "when": "26 Dec",
+    "why": ""
+   }
+  ],
+  "latest": [
+   {
+    "at": "2026-12-27T13:30:00Z",
+    "d": "A cloud provider problem hit some sessions of Claude Code on the web and Claude Cowork, says wpnews, citing Claude's status page. Most sessions were working again at 11:37 UTC, which is 5:07 PM in India.",
+    "s": "claude",
+    "src": "wpnews",
+    "t": "Some Claude cloud sessions may have lost recent files",
+    "url": "https://wpnews.pro/news/anthropic-warns-recent-files-may-be-missing-or-damaged-in-some-claude-sessions",
+    "when": "27 Dec",
+    "why": "if you used either one today, open your recent files and check them before you carry on."
+   },
+   {
+    "at": "2026-12-27T13:30:00Z",
+    "d": "The blast at the Chinakuri coal mine on 13 December has 42 confirmed deaths, and heavy damage has slowed the work of pumping out water. Eastern Coalfields has announced about ₹77 lakh in compensation for each worker who died.",
+    "s": "india",
+    "src": "Indian Express on KioskNews",
+    "t": "Bengal mine rescue enters day 14 with 20 feared trapped",
+    "url": "https://kiosknews.app/article/6aeb7d785353fe70",
+    "when": "27 Dec",
+    "why": "the number of deaths may change as the rescue goes on."
+   },
+   {
+    "at": "2026-12-27T13:30:00Z",
+    "d": "The Awami League says Bangladesh's former prime minister will enter through the Benapole land port on 28 December. She has lived in India since August 2024, and legal questions about her return are still open.",
+    "s": "world",
+    "src": "Indian Express on KioskNews",
+    "t": "Hasina's party names border crossing for her return on Monday",
+    "url": "https://kiosknews.app/article/6aeb7d785353fe70",
+    "when": "27 Dec",
+    "why": "the crossing is on the border with India, so it touches ties between the two countries."
+   },
+   {
+    "at": "2026-12-27T13:30:00Z",
+    "d": "Samuel Marks wrote on X that thousands of staff are trying to manage a group of AI agents about ten times larger. He said one agent sometimes blocks him because of a rule that another agent made up.",
+    "s": "claude",
+    "src": "Inshorts",
+    "t": "Anthropic worker says most work there now goes through AI agents",
+    "url": "https://inshorts.com/en/news/claude-researcher-reveals--shadow-company--of-ai-agents-runs-anthropic-1798370816960",
+    "when": "27 Dec",
+    "why": "if you run more than one agent, write the rules yourself and keep them in one place."
+   },
+   {
+    "at": "2026-12-27T13:30:00Z",
+    "d": "Their SUV hit a road divider near Bidadi early on Sunday, and two children are among the dead. Two more people were hurt, and the cause is not known yet.",
+    "s": "india",
+    "src": "Indian Express on KioskNews",
+    "t": "Nine pilgrims die in crash on Bengaluru-Mysuru highway",
+    "url": "https://kiosknews.app/article/6aeb7d785353fe70",
+    "when": "27 Dec",
+    "why": ""
+   }
+  ],
+  "learn": {
+   "prompt": "Below are the instructions for one of my AI agents. Rewrite them so they fit on one page. Put the three rules that matter most at the top. Join rules that repeat each other, and remove anything the agent would do anyway. If two rules clash, do not choose for me: show me both and ask. Then give me a table of everything you cut or changed, with the reason. End with one test question I can use to check that the short version still works. If I have not pasted the instructions yet, ask me for them.",
+   "steps": [
+    "Pick one agent, skill or saved prompt you use often.",
+    "Remove any names, keys or private details from its instructions.",
+    "Paste the prompt below into Claude, then paste the instructions under it.",
+    "Read the list of cuts and put back anything you really need.",
+    "Run one old case with the short version and compare the answers."
+   ],
+   "t": "cut one agent's instructions down to a single page",
+   "why": "Long instructions can bury the rules that matter most. A short page is easier for the agent to follow and easier for you to check."
+  },
+  "quiz": [
+   {
+    "a": 0,
+    "o": [
+     "200 lines",
+     "500 lines",
+     "900 lines"
+    ],
+    "q": "Past how many lines does Claude Code warn you about its memory file?",
+    "why": "It also warns you if the file is bigger than 25KB."
+   },
+   {
+    "a": 2,
+    "o": [
+     "There were fewer",
+     "They were equal",
+     "There were more"
+    ],
+    "q": "In November, how did SIPs stopped or completed compare with new SIPs?",
+    "why": "About 50.9 lakh stopped or finished, and about 49.6 lakh were new."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Paying a lower price",
+     "Seeing the cooks work",
+     "Getting a larger meal"
+    ],
+    "q": "In the food study, what went with higher quality ratings?",
+    "why": "People value a service more when they can see the effort behind it."
+   }
+  ],
+  "up": "2026-12-27T13:30:00Z"
+ },
+ {
   "at": "2026-12-26T07:22:00Z",
   "date": "2026-12-26",
   "headline": "New bank fraud rules start on 1 January: save 1930 today",
