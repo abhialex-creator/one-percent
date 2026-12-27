@@ -111,6 +111,56 @@
   ],
   "latest": [
    {
+    "at": "2026-12-27T19:30:00Z",
+    "d": "Thousands of fans were trying to enter a stadium in the capital, Yaounde, to see French rapper Tiakola on Saturday evening. The president's office says 31 people were also hurt, and an investigation has begun.",
+    "s": "world",
+    "src": "Al Jazeera on Yahoo News",
+    "t": "Crowd crush before a concert in Cameroon kills at least 21",
+    "url": "https://www.yahoo.com/news/world/articles/crowd-crush-kills-least-21-152137593.html",
+    "when": "26 to 27 Dec",
+    "why": "if you go to a big New Year show, spot the exits early and stay away from packed gates."
+   },
+   {
+    "at": "2026-12-27T19:30:00Z",
+    "d": "There is extra security at the Petrapole checkpoint in West Bengal, where Bangladesh's former prime minister may cross on Monday. She is also expected in Kolkata.",
+    "s": "world",
+    "src": "Outlook India (PTI)",
+    "t": "India tightens border security before Sheikh Hasina's planned return",
+    "url": "https://outlookindia.com/national/day-in-pics-december-27-2026",
+    "when": "27 Dec",
+    "why": "it is the Indian side of the Benapole crossing that her party named."
+   },
+   {
+    "at": "2026-12-27T19:30:00Z",
+    "d": "Nearly a foot of snow has fallen in the city, PTI reports. Security forces gave lunch to tourists stuck on the Jammu-Srinagar highway, and soldiers helped an ambulance caught in the snow in Kupwara.",
+    "s": "india",
+    "src": "Outlook India (PTI)",
+    "t": "Srinagar gets its heaviest snow in over ten years",
+    "url": "https://outlookindia.com/national/day-in-pics-december-27-2026",
+    "when": "27 Dec",
+    "why": "if you plan a winter trip there, pick bookings you can change."
+   },
+   {
+    "at": "2026-12-27T19:30:00Z",
+    "d": "PTI says ten people coming back from a visit to Tirupati died in the crash. An earlier report had put the number at nine.",
+    "s": "india",
+    "src": "Outlook India (PTI)",
+    "t": "Bengaluru-Mysuru highway crash deaths now put at ten",
+    "url": "https://outlookindia.com/national/day-in-pics-december-27-2026",
+    "when": "27 Dec",
+    "why": ""
+   },
+   {
+    "at": "2026-12-27T19:30:00Z",
+    "d": "The Simrik Air helicopter came down near Lamabagar in Nepal's Dolakha area. Photos shared by PTI show smoke rising from the site.",
+    "s": "world",
+    "src": "Outlook India (PTI)",
+    "t": "Helicopter crash in Nepal kills all four on board",
+    "url": "https://outlookindia.com/national/day-in-pics-december-27-2026",
+    "when": "27 Dec",
+    "why": ""
+   },
+   {
     "at": "2026-12-27T13:30:00Z",
     "d": "A cloud provider problem hit some sessions of Claude Code on the web and Claude Cowork, says wpnews, citing Claude's status page. Most sessions were working again at 11:37 UTC, which is 5:07 PM in India.",
     "s": "claude",
@@ -205,7 +255,7 @@
     "why": "People value a service more when they can see the effort behind it."
    }
   ],
-  "up": "2026-12-27T13:30:00Z"
+  "up": "2026-12-27T19:30:00Z"
  },
  {
   "at": "2026-12-26T07:22:00Z",
