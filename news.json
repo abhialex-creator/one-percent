@@ -111,6 +111,66 @@
   ],
   "latest": [
    {
+    "at": "2026-12-28T01:25:00Z",
+    "d": "The bank told the stock exchanges about it late on Sunday and said it has taken steps to fix it. It has not said how it happened or whether any data was taken.",
+    "s": "money",
+    "src": "Reuters on WTBX",
+    "t": "Axis Bank finds a cyber security incident, says services are normal",
+    "url": "https://wtbx.com/2026/12/27/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/",
+    "when": "27 Dec",
+    "why": "if you bank there, check your transaction alerts and report anything odd to 1930 quickly."
+   },
+   {
+    "at": "2026-12-28T01:25:00Z",
+    "d": "Saraswat Bank paused its net and mobile banking to be safe, and says no customer account was affected. Uttar Pradesh Gramin Bank took its services down after a cyberattack.",
+    "s": "money",
+    "src": "Social News XYZ",
+    "t": "Two more Indian banks switched off online services on Sunday",
+    "url": "https://www.socialnews.xyz/2026/12/27/axis-bank-flags-cyber-incident-as-third-indian-lender-hit-in-10-hours/",
+    "when": "27 Dec",
+    "why": "eleven Indian banks have reported attacks or incidents since 13 December, by this report's count."
+   },
+   {
+    "at": "2026-12-28T01:25:00Z",
+    "d": "Attackers took the money from accounts at the bank between 14 and 17 December. The first arrests in the case came on Sunday.",
+    "s": "money",
+    "src": "Social News XYZ",
+    "t": "First arrests made in ₹92.54 crore Bank of Maharashtra theft",
+    "url": "https://www.socialnews.xyz/2026/12/27/axis-bank-flags-cyber-incident-as-third-indian-lender-hit-in-10-hours/",
+    "when": "27 Dec",
+    "why": ""
+   },
+   {
+    "at": "2026-12-28T01:25:00Z",
+    "d": "Traders at Benapole paused imports and exports for Sunday and Monday, and two trains on the Bangladesh side are halted. Bangladesh's High Commission says she has no valid passport or travel permit, so her arrival is not certain.",
+    "s": "world",
+    "src": "Outlook India",
+    "t": "Border trade and trains stop before Sheikh Hasina's planned Monday return",
+    "url": "https://www.outlookindia.com/international/sheikh-hasina-return-benapole-border-security-bunkers-drones",
+    "when": "27 to 28 Dec",
+    "why": "the crossing on India's side, Petrapole, handles about 30% of India's land trade with Bangladesh."
+   },
+   {
+    "at": "2026-12-28T01:25:00Z",
+    "d": "The national disaster rescue force has now found six other mines affected by the blast. At least 10 workers from Assam are reported dead, up from eight, and nobody knows how many are still trapped.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Meghalaya mine blast: three more linked mines found, death count rises",
+    "url": "https://indianopinion.org/today-in-india-28-december-2026",
+    "when": "28 Dec",
+    "why": ""
+   },
+   {
+    "at": "2026-12-28T01:25:00Z",
+    "d": "A court in Amritsar had allowed the MP to leave custody for the session from 28 to 30 December. The Punjab and Haryana High Court cancelled that order on Sunday, after Punjab raised law and order concerns.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "High Court stops Amritpal Singh from attending Parliament this week",
+    "url": "https://indianopinion.org/today-in-india-28-december-2026",
+    "when": "27 Dec",
+    "why": ""
+   },
+   {
     "at": "2026-12-27T19:30:00Z",
     "d": "Thousands of fans were trying to enter a stadium in the capital, Yaounde, to see French rapper Tiakola on Saturday evening. The president's office says 31 people were also hurt, and an investigation has begun.",
     "s": "world",
@@ -255,7 +315,7 @@
     "why": "People value a service more when they can see the effort behind it."
    }
   ],
-  "up": "2026-12-27T19:30:00Z"
+  "up": "2026-12-28T01:25:00Z"
  },
  {
   "at": "2026-12-26T07:22:00Z",
