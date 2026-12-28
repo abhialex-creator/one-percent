@@ -102,6 +102,66 @@
   ],
   "latest": [
    {
+    "at": "2026-12-28T19:31:00Z",
+    "d": "A user found that the Windows app could check things like antivirus status and count key presses, and two builds released on Monday remove this. It was reported to be a test aimed at account farms and resellers, and not to read chats.",
+    "s": "claude",
+    "src": "Carly AI News",
+    "t": "Claude's desktop app drops a hidden device check",
+    "url": "https://www.usecarly.com/blog/ai-news-2026-12-28/",
+    "when": "28 Dec",
+    "why": "updating the app gets you a build without it, and it is a good reminder to check what any app can see on your computer."
+   },
+   {
+    "at": "2026-12-28T19:31:00Z",
+    "d": "President Trump said on Monday that US forces destroyed a military facility and a naval shipyard in the Port of Havana. Cuba had not confirmed this in AP's early report, and a later report says Cuba denies having attack weapons.",
+    "s": "world",
+    "src": "AP on Yahoo News",
+    "t": "US strikes military sites in Cuba's capital, Trump says",
+    "url": "https://www.yahoo.com/news/us/articles/trump-says-us-launched-strikes-073238072.html",
+    "when": "28 Dec",
+    "why": "AP calls it the most direct clash between the two countries since 1961."
+   },
+   {
+    "at": "2026-12-28T19:31:00Z",
+    "d": "He says he will let it become law without his signature, which happens if he does nothing by 1 January. Both houses of Congress passed it with no votes against, and it bans sales of Blackwell AI chips to China.",
+    "s": "ai",
+    "src": "Carly AI News",
+    "t": "Trump now says he will not sign the AI chip bill",
+    "url": "https://www.usecarly.com/blog/ai-news-2026-12-28/",
+    "when": "28 Dec",
+    "why": "only days ago he said he would sign it, and rules like this decide who gets the chips that AI runs on."
+   },
+   {
+    "at": "2026-12-28T19:31:00Z",
+    "d": "Its newest models, Carbon and Neon, are getting blocks on requests to crack encryption that is in wide use. Google admits some harmless requests will be refused too, and Anthropic and OpenAI set similar limits earlier in December.",
+    "s": "ai",
+    "src": "The Next Web",
+    "t": "Google stops Gemini from helping to break common encryption",
+    "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
+    "when": "27 to 28 Dec",
+    "why": "encryption is what keeps things like bank logins and private messages safe."
+   },
+   {
+    "at": "2026-12-28T19:31:00Z",
+    "d": "The index was about 3.2% below its 2025 closing level on 24 December. Even so, companies raised record sums by selling new shares to the public this year, though the totals differ between reports.",
+    "s": "money",
+    "src": "Observer Voice",
+    "t": "Nifty is on course for its first yearly fall since 2015",
+    "url": "https://observervoice.com/todays-school-assembly-news-headlines-29-december-2026-258259/",
+    "when": "24 to 28 Dec",
+    "why": "it gives you a yardstick when you look at how any fund did in 2026."
+   },
+   {
+    "at": "2026-12-28T19:31:00Z",
+    "d": "An earlier report on 26 December had put the number at seven. December rain and snow there is now among the highest in more than 35 years.",
+    "s": "india",
+    "src": "Observer Voice",
+    "t": "Deaths in Jammu and Kashmir's snow and rain reach eleven",
+    "url": "https://observervoice.com/todays-school-assembly-news-headlines-29-december-2026-258259/",
+    "when": "28 Dec",
+    "why": "anyone with a trip there this week should check road, train and flight updates first."
+   },
+   {
     "at": "2026-12-28T13:30:00Z",
     "d": "The former prime minister was stopped at the border gate on Monday, after she had finished her exit checks on the Indian side. She left by helicopter and says she will try again in January.",
     "s": "world",
@@ -176,7 +236,7 @@
     "why": "The clock starts when the bank finds the incident."
    }
   ],
-  "up": "2026-12-28T13:30:00Z"
+  "up": "2026-12-28T19:31:00Z"
  },
  {
   "at": "2026-12-27T07:22:00Z",
