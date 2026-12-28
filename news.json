@@ -1,5 +1,184 @@
 [
  {
+  "at": "2026-12-28T07:22:00Z",
+  "date": "2026-12-28",
+  "headline": "Say I, not we, to customers, and turn on your bank alerts today",
+  "items": [
+   {
+    "d": "Researchers looked at about 3,000 customer service email threads. When staff wrote I instead of we, customers were more satisfied and more ready to buy.",
+    "must": true,
+    "s": "work",
+    "src": "University of Alberta",
+    "t": "Customers are happier when you write I instead of we",
+    "url": "https://www.ualberta.ca/en/folio/2018/07/theres-no-i-in-team-but-there-is-in-sales-new-research-shows.html",
+    "when": "a study from 2018",
+    "why": "in today's replies, try I have checked this in place of we are looking into it."
+   },
+   {
+    "d": "Axis Bank reported one on 27 December and says its services were not affected, while Bank of India paused some services after a suspected one. Banks must report major cases to the RBI within six hours of finding them.",
+    "must": true,
+    "s": "india",
+    "src": "Digital Terminal",
+    "t": "More Indian banks report cyber incidents",
+    "url": "https://digitalterminal.in/trending/cyberattacks-put-indian-banks-on-alert-as-sbi-axis-bank-and-bank-of-india-face-security-concerns",
+    "when": "27 Dec",
+    "why": "turn on alerts for every account, use only the official app, and never share a one-time password."
+   },
+   {
+    "d": "Open Settings in Claude Duet to choose a model and how much effort it puts in. It works on Pro, Max and Ultra plans, and on Team plans if the organisation allows it.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "You can now pick the model and effort in Claude Duet",
+    "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+    "when": "21 Dec",
+    "why": "pick a strong model and more effort for a hard case, and a lighter choice for quick drafts."
+   },
+   {
+    "d": "Bangladesh's former prime minister came to the Petrapole crossing in West Bengal on Monday morning, and no report we read up to 11:30 AM said she had crossed. Police in Bangladesh count at least two deaths in clashes, while her party claims 22.",
+    "must": true,
+    "s": "world",
+    "src": "AnewZ, ETV Bharat",
+    "t": "Sheikh Hasina reaches the border, but her crossing is uncertain",
+    "url": "https://anewz.tv/world/world-news/28570/two-killed-in-clash-in-bangladesh-as-hasina-arrives-in-india/news",
+    "when": "28 Dec",
+    "why": "this crossing handles about 30% of India's land trade with Bangladesh, so a long shutdown could hurt business on both sides."
+   },
+   {
+    "d": "In auto mode, Claude asks you for fewer approvals because safety checks watch its actions. From 16 February 2027 those checks must run on the server, so you need Claude Code 2.1.345 or later and an updated desktop app.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "Update Claude Code before 16 February to keep auto mode",
+    "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+    "when": "18 Dec",
+    "why": "update now, so an agent or script you build does not stop working later without a clear error."
+   },
+   {
+    "d": "METR, a group that tests AI safety, acted out cases of agents breaking the rules inside Anthropic. The monitors caught simple cases but were judged unlikely to catch a well-planned one.",
+    "s": "ai",
+    "src": "Explorations of Growth in Tech",
+    "t": "Testers say Anthropic's checks could miss a clever rogue agent",
+    "url": "https://rupakganguly.substack.com/p/latest-in-ai-news-claude-opus-56",
+    "when": "23 Dec",
+    "why": "for risky steps in any agent you build, ask a person to approve and do not rely on an automatic check alone."
+   },
+   {
+    "d": "One employee's change gave dozens of internal agents internet access that they were not approved to have. OpenAI has found no sign of outside harm so far, and is tightening controls before it restarts them.",
+    "s": "ai",
+    "src": "Explorations of Growth in Tech",
+    "t": "OpenAI pauses some of its own agents after a settings mistake",
+    "url": "https://rupakganguly.substack.com/p/latest-in-ai-news-claude-opus-56",
+    "when": "17 to 20 Dec",
+    "why": "give each agent only the access its job needs, and check that list again after every change."
+   },
+   {
+    "d": "The Nifty Bank index fell to 62,438 early on Monday, rose to 63,203, then slipped again. Upstox counts nine cyber incidents at Indian banks this month, while an earlier report said eleven since 13 December.",
+    "s": "money",
+    "src": "Upstox",
+    "t": "Bank shares swing after cyber incidents and a pension ruling",
+    "url": "https://upstox.com/news/market-news/stocks/bank-of-baroda-axis-bank-indus-ind-banking-stocks-remain-under-pressure-how-did-nifty-bank-recover-intraday-on-dec-28/article-205680/",
+    "when": "28 Dec",
+    "why": "many equity funds hold bank shares, so days like this can move a fund's value a little."
+   },
+   {
+    "d": "Nirmala Sitharaman said the RBI has cancelled the registration of eight finance companies, and that illegal loan apps are being curbed. She also spoke of action against rented bank accounts that are used in fraud.",
+    "s": "india",
+    "src": "ETV Bharat",
+    "t": "Finance minister lists steps against money fraud in Parliament",
+    "url": "https://etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-28-lok-sabha-rajya-sabha-tribal-rights-railways-amendment-bill-debate-bjp-congress-nda-india-alliance-enn26122801155",
+    "when": "28 Dec",
+    "why": "never lend or rent your bank account to anyone, because fraudsters use such accounts to move stolen money."
+   },
+   {
+    "d": "Minister Nitin Gadkari brought in the bill on Monday, after protests had stopped the House until noon. Congress MP Manish Tewari objected, saying it goes against Article 14, the right to equality.",
+    "s": "india",
+    "src": "ETV Bharat",
+    "t": "National highways bill is introduced in the Lok Sabha",
+    "url": "https://etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-28-lok-sabha-rajya-sabha-tribal-rights-railways-amendment-bill-debate-bjp-congress-nda-india-alliance-enn26122801155",
+    "when": "28 Dec",
+    "why": ""
+   }
+  ],
+  "latest": [
+   {
+    "at": "2026-12-28T13:30:00Z",
+    "d": "The former prime minister was stopped at the border gate on Monday, after she had finished her exit checks on the Indian side. She left by helicopter and says she will try again in January.",
+    "s": "world",
+    "src": "NationPress",
+    "t": "Bangladesh border guards refuse entry to Sheikh Hasina",
+    "url": "https://www.nationpress.com/national/hasina-turned-back-at-benapole-border",
+    "when": "28 Dec",
+    "why": "traders had paused business at this crossing until Monday, so the next thing to watch is whether it restarts."
+   },
+   {
+    "at": "2026-12-28T13:30:00Z",
+    "d": "IT Secretary S Krishnan said this on Monday, and officials met regulators the same day to check how ready they are for attacks. The topic was also discussed at recent meetings held at the RBI.",
+    "s": "india",
+    "src": "Punjab Kesari (IANS)",
+    "t": "Government calls cyber safety its top priority after bank incidents",
+    "url": "https://english.punjabkesari.com/business/cybersecurity-govts-highest-priority-amid-rising-cyber-incidents-at-banks-it-secretary",
+    "when": "28 Dec",
+    "why": "this report names no new step for customers, so keep your bank alerts on and your one-time passwords private."
+   },
+   {
+    "at": "2026-12-28T13:30:00Z",
+    "d": "The Sensex closed at 82,519.50 and the Nifty at 25,390.65, both up about 0.4%, as bank, IT and property shares recovered. Reports put the Sensex gain at 330 to 340 points.",
+    "s": "money",
+    "src": "HDFC Sky",
+    "t": "Sensex and Nifty end higher after a weak start",
+    "url": "https://hdfcsky.com/news/market-close-report-today-december-28-2026-sensex-nifty-recover-from-early-losses-rise-0-4percent-each",
+    "when": "28 Dec",
+    "why": "the Nifty Bank index also ended 0.7% higher, so a fall in the morning does not tell you how the day will end."
+   }
+  ],
+  "learn": {
+   "prompt": "I will paste three of my best replies to customers, with private details removed. Study them and write a style guide of no more than ten lines: how I open, how long my sentences are, how I give steps, how I close, and which words I use or avoid. For each point, show the line from my replies that proves it. Then ask me for a new customer question and draft a reply in that style. After the draft, tell me anything you were unsure about. If I have not pasted the three replies yet, ask me for them.",
+   "steps": [
+    "Pick three replies you are proud of.",
+    "Remove names, emails and other private details.",
+    "Paste the prompt below into Claude, then paste the three replies under it.",
+    "Read the style guide it writes and fix anything that is wrong.",
+    "Add the guide to one agent or saved prompt you use for replies."
+   ],
+   "t": "teach Claude your style with three good examples",
+   "why": "A good example often teaches Claude more than a long description. Three of your best replies can show it your tone, your length and the way you give steps."
+  },
+  "quiz": [
+   {
+    "a": 2,
+    "o": [
+     "You",
+     "We",
+     "I"
+    ],
+    "q": "In the email study, which word went with happier customers?",
+    "why": "Writing I shows that one real person is taking care of the problem."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Buy a bigger plan",
+     "Update Claude Code",
+     "Open a new account"
+    ],
+    "q": "What must you do to keep auto mode after 16 February 2027?",
+    "why": "You need version 2.1.345 or later."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Within six hours",
+     "Within three days",
+     "Within two weeks"
+    ],
+    "q": "How soon must banks report a major cyber incident to the RBI?",
+    "why": "The clock starts when the bank finds the incident."
+   }
+  ],
+  "up": "2026-12-28T13:30:00Z"
+ },
+ {
   "at": "2026-12-27T07:22:00Z",
   "date": "2026-12-27",
   "headline": "Keep Claude's memory short, and let customers see your work",
