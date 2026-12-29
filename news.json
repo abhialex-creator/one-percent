@@ -102,6 +102,46 @@
   ],
   "latest": [
    {
+    "at": "2026-12-29T01:27:00Z",
+    "d": "Its foreign minister announced this hours after the US attack on Havana's port, and its president says one person was hurt. President Trump told NBC there could be more strikes.",
+    "s": "world",
+    "src": "ABC News Australia",
+    "t": "Cuba cuts diplomatic ties with the US after the strikes",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+    "when": "28 Dec",
+    "why": "other countries are split: China and France criticised the strikes, while Argentina and Colombia praised them."
+   },
+   {
+    "at": "2026-12-29T01:27:00Z",
+    "d": "Banks reported 10,085 frauds worth ₹48,379 crore in 2025-26, against 23,707 cases worth ₹31,034 crore the year before, says the RBI. A large part of the amount, ₹30,364 crore, comes from 315 older cases that were checked again after a 2023 Supreme Court ruling.",
+    "s": "money",
+    "src": "Indian Opinion",
+    "t": "Bank fraud cases fall, but the money involved jumps 56%",
+    "url": "https://indianopinion.org/today-in-india-29-december-2026",
+    "when": "29 Dec",
+    "why": "much of the total is from old cases, so the jump alone does not show that new fraud is rising."
+   },
+   {
+    "at": "2026-12-29T01:27:00Z",
+    "d": "Six more bodies were found on Monday, and the dead include four soldiers in the Machil area. Other counts for Jammu, Kashmir and Ladakh in the same news digest range from nine to at least 12.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Avalanche deaths in Jammu and Kashmir rise to sixteen",
+    "url": "https://indianopinion.org/today-in-india-29-december-2026",
+    "when": "28 Dec",
+    "why": "the count in the last update was eleven, so it may change again."
+   },
+   {
+    "at": "2026-12-29T01:27:00Z",
+    "d": "The orange alert covers places above 2,900 metres in Uttarkashi, Chamoli, Rudraprayag, Pithoragarh and Bageshwar, and ends on 29 December. Reports differ on the danger level, with one saying level 3 and others level 2.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Uttarakhand warns of avalanches in five districts until 5 PM today",
+    "url": "https://indianopinion.org/today-in-india-29-december-2026",
+    "when": "28 to 29 Dec",
+    "why": "if you know someone trekking there, tell them to check with local officials before going higher."
+   },
+   {
     "at": "2026-12-28T19:31:00Z",
     "d": "A user found that the Windows app could check things like antivirus status and count key presses, and two builds released on Monday remove this. It was reported to be a test aimed at account farms and resellers, and not to read chats.",
     "s": "claude",
@@ -236,7 +276,7 @@
     "why": "The clock starts when the bank finds the incident."
    }
   ],
-  "up": "2026-12-28T19:31:00Z"
+  "up": "2026-12-29T01:27:00Z"
  },
  {
   "at": "2026-12-27T07:22:00Z",
