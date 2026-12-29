@@ -102,6 +102,46 @@
   ],
   "latest": [
    {
+    "at": "2026-12-29T19:25:00Z",
+    "d": "At an emergency Security Council meeting on Tuesday, Antonio Guterres said the US strikes broke international law. President Trump says they were aimed at a drone and missile programme, and he has not ruled out more.",
+    "s": "world",
+    "src": "AP on KSAT",
+    "t": "UN chief asks all sides to step back after Cuba strikes",
+    "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/",
+    "when": "29 Dec",
+    "why": "Cuba asked for this meeting, and the AP report we read, last updated on Tuesday morning US time, mentions no vote."
+   },
+   {
+    "at": "2026-12-29T19:25:00Z",
+    "d": "The Lok Sabha passed it late on Tuesday after more than four hours of debate, a day after the Rajya Sabha. The minister says there is no plan to privatise the railways, while a DMK member said the bill could lead to it.",
+    "s": "india",
+    "src": "ETV Bharat",
+    "t": "Parliament passes railways bill after Lok Sabha says yes",
+    "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-29-lok-sabha-rajya-sabha-tribal-rights-bills-govt-agenda-nda-bjp-congress-opposition-india-discussion-enn26122900945",
+    "when": "29 Dec",
+    "why": "it raises the penalties for throwing stones at trains, damage and theft, and prepares the ground for high-speed rail."
+   },
+   {
+    "at": "2026-12-29T19:25:00Z",
+    "d": "The S&P 500 slipped 0.16% to 7,406.85 and the Nasdaq fell 0.14% as trading began on Tuesday. Reuters points to coming limits on chip exports to China, rising US bond yields and tension over Cuba.",
+    "s": "money",
+    "src": "Reuters on Investing.com",
+    "t": "US shares open slightly lower on AI chip and bond worries",
+    "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
+    "when": "29 Dec",
+    "why": "these are opening numbers, so the day may have ended differently."
+   },
+   {
+    "at": "2026-12-29T19:25:00Z",
+    "d": "People who traffic or supply banned substances in sport could get up to five years in prison and a fine of up to ₹2 lakh. If the athlete is under 18, it can be up to ten years and ₹5 lakh.",
+    "s": "india",
+    "src": "ETV Bharat",
+    "t": "Parliament passes bill to jail suppliers of banned sports drugs",
+    "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-29-lok-sabha-rajya-sabha-tribal-rights-bills-govt-agenda-nda-bjp-congress-opposition-india-discussion-enn26122900945",
+    "when": "29 Dec",
+    "why": "doctors who give such a medicine in good faith in an emergency are exempt."
+   },
+   {
     "at": "2026-12-29T13:26:00Z",
     "d": "The test ran from 15 to 27 December for fewer than 10% of people on Claude's desktop app, on Free, Pro, Max and Ultra plans. Anthropic says it did not read chats or typing, but admits the code was broader than it needed to be.",
     "s": "claude",
@@ -206,7 +246,7 @@
     "why": "The RBI report puts it at 1.5%, down from 1.7% in March."
    }
   ],
-  "up": "2026-12-29T13:26:00Z"
+  "up": "2026-12-29T19:25:00Z"
  },
  {
   "at": "2026-12-28T07:22:00Z",
