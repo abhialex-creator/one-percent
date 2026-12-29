@@ -1,5 +1,214 @@
 [
  {
+  "at": "2026-12-29T07:20:51Z",
+  "date": "2026-12-29",
+  "headline": "Look back after a hard case: reviews lift performance by about 25%",
+  "items": [
+   {
+    "d": "Researchers combined 46 sets of results from 2,136 people and found that those who held a review after a task did about 25% better on average. The reviews took about 18 minutes, looked at one real event, and were meant for learning, not for judging anyone.",
+    "must": true,
+    "s": "work",
+    "src": "cebma.org",
+    "t": "A short review after the work makes people better at it",
+    "url": "https://cebma.org/assets/Uploads/Tannenbaum-Cerasoli.pdf",
+    "when": "a classic from 2013",
+    "why": "after your next hard case, write down what happened, why, and what you will change"
+   },
+   {
+    "d": "When Claude does a task in a browser, you can now type a PIN or API key into a separate secure form instead of the chat. It is still rolling out on Pro, Max and Ultra plans, and on some Team and Enterprise plans.",
+    "must": true,
+    "s": "claude",
+    "src": "claude.com",
+    "t": "Claude can take PINs and API keys in a secure form",
+    "url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+    "when": "18 Dec",
+    "why": "use the form when a browser task needs a key, so you do not have to paste it into the chat"
+   },
+   {
+    "d": "The RBI's yearly banking report says bad loans were 1.5% of all loans at the end of September, down from 1.7% in March. It also warns that powerful AI could make cyber attacks faster and bigger, and that sharing the same technology suppliers adds to the risk.",
+    "must": true,
+    "s": "money",
+    "src": "eletsonline.com",
+    "t": "Bad loans at Indian banks fall to a multi-decade low",
+    "url": "https://bfsi.eletsonline.com/rbi-trend-progress-report/",
+    "when": "28 Dec",
+    "why": "it is a simple health check on the banks that hold people's savings"
+   },
+   {
+    "d": "President Trump says the US struck Cuba to destroy drones and missiles that could reach America, while Cuba's ambassador says it never planned an attack. The leader of the House Democrats says the House will take up a resolution on the president's war powers.",
+    "must": true,
+    "s": "world",
+    "src": "abcnews.com",
+    "t": "US lawmakers plan a war powers debate after Cuba strikes",
+    "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+    "when": "28 to 29 Dec",
+    "why": ""
+   },
+   {
+    "d": "He won the title in Istanbul, finishing ahead of the reigning champion, Magnus Carlsen. He is the second Indian to win the open title, after Viswanathan Anand.",
+    "must": true,
+    "s": "india",
+    "src": "careerindia.com",
+    "t": "India's V Pranav wins the World Rapid Chess Championship",
+    "url": "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-29-2026-national-international-education-sports-070841.html",
+    "when": "reported 29 Dec",
+    "why": ""
+   },
+   {
+    "d": "If you go back to a conversation in the terminal while it is still open in the desktop app or another terminal, a notice now appears. The two copies cannot see each other's work.",
+    "s": "claude",
+    "src": "code.claude.com",
+    "t": "Claude Code tells you when a chat is open twice",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "when": "21 Dec",
+    "why": "it helps you avoid building on an old copy of your own work"
+   },
+   {
+    "d": "The experimental advisor will be off by default from 5 January 2027 when Claude Code runs through Anthropic's own API and apps. A setting can still turn it back on for now.",
+    "s": "claude",
+    "src": "claude.com",
+    "t": "Claude Code's trial advisor turns off on 5 January",
+    "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+    "when": "21 Dec",
+    "why": "if you use the advisor, expect it to stop that day unless you change the setting"
+   },
+   {
+    "d": "The meeting is expected on 30 December, when the winter session of Parliament ends. Trade deals with the EU, the US and Canada, and the women's quota, are on the expected agenda.",
+    "s": "india",
+    "src": "indianopinion.org",
+    "t": "PM Modi expected to meet all his ministers on Wednesday",
+    "url": "https://indianopinion.org/today-in-india-29-december-2026",
+    "when": "29 Dec",
+    "why": ""
+   },
+   {
+    "d": "The Sensex was up about 178 points at 10 AM but down more than 260 points, near 82,250, at noon. Defence shares fell about 2% as a group, and the Nifty was about 3% lower for the year as of Monday.",
+    "s": "money",
+    "src": "business-standard.com",
+    "t": "Sensex slips by midday after a better start",
+    "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+    "when": "29 Dec, noon",
+    "why": ""
+   },
+   {
+    "d": "Bank branches in India rose to about 1.69 lakh by the end of March, from 1.64 lakh a year before. Cash machines fell to 2,47,082 from 2,51,057, the RBI's yearly report shows.",
+    "s": "money",
+    "src": "eletsonline.com",
+    "t": "India has more bank branches but fewer cash machines",
+    "url": "https://bfsi.eletsonline.com/rbi-trend-progress-report/",
+    "when": "28 Dec",
+    "why": ""
+   }
+  ],
+  "latest": [
+   {
+    "at": "2026-12-29T13:26:00Z",
+    "d": "The test ran from 15 to 27 December for fewer than 10% of people on Claude's desktop app, on Free, Pro, Max and Ultra plans. Anthropic says it did not read chats or typing, but admits the code was broader than it needed to be.",
+    "s": "claude",
+    "src": "IANS",
+    "t": "Anthropic apologises for device test and is deleting the data",
+    "url": "https://ianslive.in/anthropic-removes-claude-fraud-detection-test-after-privacy-concerns--20261229155213",
+    "when": "29 Dec",
+    "why": "you do not need to ask for deletion, and installing the newest desktop version removes the leftover code."
+   },
+   {
+    "at": "2026-12-29T13:26:00Z",
+    "d": "The bank found the problem on Monday and says its digital banking and payments are working as normal. It has not said what happened or whether any customer data was taken.",
+    "s": "money",
+    "src": "Business Standard",
+    "t": "Bandhan Bank becomes the latest to report a cyber incident",
+    "url": "https://www.business-standard.com/amp/industry/banking/cybersecurity-incidents-hit-bandhan-bank-info-edge-platforms-what-we-know-126122900141_1.html",
+    "when": "28 to 29 Dec",
+    "why": "several banks have reported trouble this month, so it is worth looking through your bank messages for payments you did not make."
+   },
+   {
+    "at": "2026-12-29T13:26:00Z",
+    "d": "The Sensex fell about 337 points to about 82,182, and the Nifty lost 0.46% to end at 25,274.85. Oil prices rose after attacks on ships in the Strait of Hormuz, and the rupee slipped to 93.57 against the US dollar.",
+    "s": "money",
+    "src": "HDFC Sky",
+    "t": "Sensex and Nifty close lower as bank shares fall",
+    "url": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh",
+    "when": "29 Dec",
+    "why": "India buys much of its oil from other countries, so costlier oil can push up prices at home."
+   },
+   {
+    "at": "2026-12-29T13:26:00Z",
+    "d": "China asked the US to stop its military action at once, and Russia's Foreign Ministry condemned the strike. The UN Security Council is expected to meet on Tuesday at 10 AM in New York, which is 8:30 PM in India.",
+    "s": "world",
+    "src": "ABC News",
+    "t": "China and Russia criticise US strike on Cuba before UN meeting",
+    "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+    "when": "29 Dec",
+    "why": ""
+   },
+   {
+    "at": "2026-12-29T13:26:00Z",
+    "d": "Info Edge says there was access without permission at the matchmaking site and at Zwayam Digital, a company it owns. It says these two do not store bank or card details, and that its job site Naukri was not affected.",
+    "s": "india",
+    "src": "Business Standard",
+    "t": "Jeevansathi's owner reports that someone got into its systems",
+    "url": "https://www.business-standard.com/amp/industry/banking/cybersecurity-incidents-hit-bandhan-bank-info-edge-platforms-what-we-know-126122900141_1.html",
+    "when": "29 Dec",
+    "why": "it is still checking what information was involved, so be careful with unexpected calls or messages if you have a profile there."
+   },
+   {
+    "at": "2026-12-29T13:26:00Z",
+    "d": "The upper house passed it on Monday while opposition members walked out, and it was on the Lok Sabha's list for Tuesday. The railways minister says it will help pay for systems like high-speed rail and keep people safe, while the opposition says it could lead to privatisation.",
+    "s": "india",
+    "src": "The Pioneer",
+    "t": "Railways bill passes the Rajya Sabha, Lok Sabha is next",
+    "url": "https://dailypioneer.com/india/parliament-winter-session-day-6-live-updates-lok-sabha-takes-up-anti-doping-railways-and-tobacco-board-bills",
+    "when": "28 to 29 Dec",
+    "why": ""
+   }
+  ],
+  "learn": {
+   "prompt": "Help me write a stop and ask rule for one of my AI agents. First ask me, one question at a time: what the agent does, what tools it can use, and what would be hard to undo if it went wrong. Then write a rule of no more than eight lines with three parts: things it can do alone, things it must ask me about first, and things it must never do. Tell it what to say when it stops: what it found, what it is unsure about, and the choice it needs from me. End with three made-up test cases, one for each part, and what the agent should do in each.",
+   "steps": [
+    "Pick one agent you have built, or one you want to build.",
+    "Write down three things it must never do without asking you.",
+    "Paste the prompt below into Claude and answer its questions.",
+    "Add the finished rule near the top of your agent's instructions.",
+    "Test it with one made-up case that should make it stop."
+   ],
+   "t": "write a rule that tells your agent when to stop and ask",
+   "why": "An agent that guesses about a deletion, a refund or a private detail can cause real trouble. A short list of moments when it must stop keeps you in charge."
+  },
+  "quiz": [
+   {
+    "a": 0,
+    "o": [
+     "About 25%",
+     "About 5%",
+     "About 60%"
+    ],
+    "q": "In the studies, how much better did people do on average after a review?",
+    "why": "Across 46 sets of results, reviews lifted performance by about a quarter."
+   },
+   {
+    "a": 1,
+    "o": [
+     "In a shared project file",
+     "In a separate secure form",
+     "In a note on your phone"
+    ],
+    "q": "Where can you now type an API key during a Claude browser task?",
+    "why": "The secure form means the key does not have to go in the chat."
+   },
+   {
+    "a": 2,
+    "o": [
+     "4.5%",
+     "3.0%",
+     "1.5%"
+    ],
+    "q": "What share of loans at Indian banks were bad at the end of September?",
+    "why": "The RBI report puts it at 1.5%, down from 1.7% in March."
+   }
+  ],
+  "up": "2026-12-29T13:26:00Z"
+ },
+ {
   "at": "2026-12-28T07:22:00Z",
   "date": "2026-12-28",
   "headline": "Say I, not we, to customers, and turn on your bank alerts today",
