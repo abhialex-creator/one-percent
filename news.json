@@ -111,6 +111,56 @@
   ],
   "latest": [
    {
+    "at": "2026-12-30T19:25:00Z",
+    "d": "People who missed the main date can still file for income earned in 2025-26 until the end of Thursday. The late fee is ₹1,000 if total income is up to ₹5 lakh, and ₹5,000 above that.",
+    "s": "money",
+    "src": "Dainik Jagran English",
+    "t": "31 December is the last day for late tax returns",
+    "url": "https://english.dainikjagranmpcg.com/top-stories/december-31-news-itr-deadline-global-updates-new-year/article-55431",
+    "when": "31 Dec",
+    "why": "if you have already filed and only need to fix a mistake, this report says a revised return can be sent until 31 March 2027."
+   },
+   {
+    "at": "2026-12-30T19:25:00Z",
+    "d": "An unnamed source told Reuters that Anthropic spotted and blocked attempts to get into its systems. The source says there is no sign that code, customer data or Claude's models were taken.",
+    "s": "claude",
+    "src": "Reuters on Investing.com",
+    "t": "Anthropic stopped break-in attempts like the one at Google, Reuters hears",
+    "url": "https://investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714",
+    "when": "30 Dec",
+    "why": "this rests on one unnamed source and the report has no statement from Anthropic, so wait for an official word before you treat it as settled."
+   },
+   {
+    "at": "2026-12-30T19:25:00Z",
+    "d": "Reports differ on the size: Al Jazeera says 700 prisoners, while another report says 1,400 over two days. A 48-hour truce is due to start at 2:31 AM India time on 31 December.",
+    "s": "world",
+    "src": "Al Jazeera",
+    "t": "Russia and Ukraine begin prisoner swap before a New Year truce",
+    "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+    "when": "30 Dec",
+    "why": "it is the second of three short holiday truces, and heavy strikes on Ukraine continued just before it."
+   },
+   {
+    "at": "2026-12-30T19:25:00Z",
+    "d": "Heavy snow has disrupted roads across Himachal Pradesh. Schools in the affected areas were closed on 30 December.",
+    "s": "india",
+    "src": "Dainik Jagran English",
+    "t": "Red avalanche warning for Lahaul and Spiti in Himachal",
+    "url": "https://english.dainikjagranmpcg.com/top-stories/december-31-news-itr-deadline-global-updates-new-year/article-55431",
+    "when": "30 Dec",
+    "why": "if anyone you know is going to the hills for New Year, ask them to check the roads before they leave."
+   },
+   {
+    "at": "2026-12-30T19:25:00Z",
+    "d": "Mohamed Ikram Abdul Latheef says immigration officers at Chennai airport refused him entry and held him for several hours. India's foreign ministry is examining the case.",
+    "s": "india",
+    "src": "Dainik Jagran English",
+    "t": "India looks into airport complaint by aide to Maldives president",
+    "url": "https://english.dainikjagranmpcg.com/top-stories/december-31-news-itr-deadline-global-updates-new-year/article-55431",
+    "when": "30 Dec",
+    "why": "the Maldives is a close sea neighbour, so a case like this can touch ties between the two countries."
+   },
+   {
     "at": "2026-12-30T13:26:00Z",
     "d": "Iran's earlier count on Wednesday was two ships, and it says they were smuggling oil. This is Iran's own number, and Iran has also criticised South Korea over its mission in the strait.",
     "s": "world",
@@ -185,7 +235,7 @@
     "why": "So your code should check the format before it uses the answer."
    }
   ],
-  "up": "2026-12-30T13:26:00Z"
+  "up": "2026-12-30T19:25:00Z"
  },
  {
   "at": "2026-12-29T07:20:51Z",
