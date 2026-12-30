@@ -1,5 +1,193 @@
 [
  {
+  "at": "2026-12-30T07:22:00Z",
+  "date": "2026-12-30",
+  "headline": "Be warm at the start and end, and practical in the middle",
+  "items": [
+   {
+    "d": "Researchers studied hundreds of service conversations at two firms and also ran four experiments. Friendly words made customers happier at the start and end, while clear, businesslike words worked best in the middle and went with more spending.",
+    "must": true,
+    "s": "work",
+    "src": "Schulich School of Business",
+    "t": "Be warm first and last, but practical in the middle",
+    "url": "https://schulich.yorku.ca/news/in-sales-and-marketing-conversations-timing-is-everything",
+    "when": "a study from 2024",
+    "why": "open and close your next reply with a kind line, and keep the middle for the steps that fix the problem"
+   },
+   {
+    "d": "Since April, investors can freeze a folio, which is their account with a fund house, through the MF Central site. This blocks withdrawals, switches and changes such as a new bank account, while SIPs keep running.",
+    "must": true,
+    "s": "money",
+    "src": "Upstox",
+    "t": "You can lock your mutual fund folios against withdrawals",
+    "url": "https://upstox.com/news/personal-finance/mutual-funds/year-ender-2026-10-key-mutual-fund-rule-changes-announced-by-sebi-that-investors-must-know/article-204359/",
+    "when": "started April 2026",
+    "why": "a useful extra lock to know about while banks report cyber trouble; it is for folios not held in demat, and unlocking needs a double one-time password check"
+   },
+   {
+    "d": "Developers can ask Claude to answer in a fixed format, such as a form with set fields. With Opus 5.6 and Sonnet 5.6 the API no longer promises a perfect match, and it gives a stop reason called schema_enforcement_failed when it cannot do it.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "New Claude models may not always match your set format",
+    "url": "https://claude.com/changelog/structured-outputs-v2",
+    "when": "21 Dec",
+    "why": "if an agent you build passes Claude's answer to another step, make it check the format first"
+   },
+   {
+    "d": "It told Parliament during the winter session, which ends today, that a strong El Nino could hit wheat, mustard and lentils. El Nino is a warming of the Pacific Ocean that can change rain and heat in India, and the risk is said to run until March to May 2027.",
+    "must": true,
+    "s": "india",
+    "src": "NationPress",
+    "t": "Government warns El Nino could hurt wheat and lentil crops",
+    "url": "https://www.nationpress.com/national/winter-session-ends-after-vanvasi-adivasi-row",
+    "when": "30 Dec",
+    "why": "smaller crops can push up the price of flour, cooking oil and dal at home"
+   },
+   {
+    "d": "Iran's Revolutionary Guard Navy says explosions set two ships on fire on Wednesday, one in the east of the strait and one in the west. It accuses them of smuggling oil, and has not named the ships, the cause or any injuries.",
+    "must": true,
+    "s": "world",
+    "src": "Anadolu Agency",
+    "t": "Two tankers catch fire in the Strait of Hormuz, Iran says",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271",
+    "when": "30 Dec",
+    "why": "India buys much of its oil from other countries, so trouble on this sea route can reach fuel prices here"
+   },
+   {
+    "d": "The company says someone used an employee's access details to get into a testing environment on 24 and 25 December. The code came from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "s": "ai",
+    "src": "Anadolu Agency",
+    "t": "Google says an intruder stole code from two Gemini models",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271",
+    "when": "24 to 25 Dec",
+    "why": "one person's access was enough, so keep your own passwords and API keys out of chats and public files"
+   },
+   {
+    "d": "In VS Code, Show older messages brings back the earlier part of a very long or shortened session. In the terminal, the /diff view now has a separate tab for each repository.",
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "Claude Code makes long sessions easier to look back on",
+    "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+    "when": "14 to 18 Dec",
+    "why": "it helps when you want to check why you or Claude made a choice hours ago"
+   },
+   {
+    "d": "Jio Financial Services says the problem involved a system run by an outside company. It follows a run of cyber incidents reported by Indian banks this month.",
+    "s": "money",
+    "src": "Business Standard",
+    "t": "Jio Payments Bank reports a cyber incident at a supplier",
+    "url": "https://business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html",
+    "when": "30 Dec",
+    "why": "if you use this bank, look through your recent payments and keep your alerts on"
+   },
+   {
+    "d": "By early afternoon the Sensex had dropped about 900 points from its highest level of the day, after lower oil prices in Asia helped the start. Dixon Technologies fell as much as 12% after ending a display venture with HKC Overseas.",
+    "s": "money",
+    "src": "Business Standard",
+    "t": "Shares give back a strong early rise",
+    "url": "https://business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html",
+    "when": "30 Dec, midday",
+    "why": ""
+   },
+   {
+    "d": "The airline has not run its regular flights since 5 December, and has now extended the stop. It has not given a firm date for starting again.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "SpiceJet's regular flights stay stopped until 21 January",
+    "url": "https://indianopinion.org/today-in-india-30-december-2026",
+    "when": "30 Dec",
+    "why": "if you or your family hold a SpiceJet booking, check with the airline before you plan around it"
+   },
+   {
+    "d": "A special check removed 45.3 lakh names and added 10.7 lakh, though the figures do not show why each name went. Across 21 states and union territories with final lists, the total has gone from 80.4 crore to 71.8 crore.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Jharkhand's final voter list has 2.30 crore names",
+    "url": "https://indianopinion.org/today-in-india-30-december-2026",
+    "when": "30 Dec",
+    "why": ""
+   }
+  ],
+  "latest": [
+   {
+    "at": "2026-12-30T13:26:00Z",
+    "d": "Iran's earlier count on Wednesday was two ships, and it says they were smuggling oil. This is Iran's own number, and Iran has also criticised South Korea over its mission in the strait.",
+    "s": "world",
+    "src": "Al Jazeera",
+    "t": "Iran now says six tankers are on fire near Hormuz",
+    "url": "https://aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
+    "when": "30 Dec",
+    "why": "a lot of the world's oil passes through this narrow stretch of sea, so trouble there can move fuel prices in India."
+   },
+   {
+    "at": "2026-12-30T13:26:00Z",
+    "d": "The Sensex closed at 81,546.42, down 0.77%, and the Nifty lost 0.78% to end at 25,078.65. Bank and metal shares fell, and both indexes are on track for their first yearly fall in 11 years.",
+    "s": "money",
+    "src": "HDFC Sky",
+    "t": "Sensex ends 636 points lower after losing its early gains",
+    "url": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains",
+    "when": "30 Dec",
+    "why": "these are the closing numbers, while the main brief had only the early afternoon ones."
+   },
+   {
+    "at": "2026-12-30T13:26:00Z",
+    "d": "Both Houses closed on Wednesday with no date set for the next sitting. Lok Sabha Speaker Om Birla said the House worked over 41% more than its planned hours.",
+    "s": "india",
+    "src": "Webindia123",
+    "t": "Parliament's winter session ends with seven bills passed",
+    "url": "https://news.webindia123.com/news/Articles/India/20261230/4538491.html",
+    "when": "30 Dec",
+    "why": "the railways bill and the sports drugs bill you read about on Tuesday were passed in this session."
+   }
+  ],
+  "learn": {
+   "prompt": "I will paste a customer message with private details removed. Fill in this form and write nothing else before it. Product area: / What they want: / What they have tried: / What is missing: / Urgency (low, medium or high, with the reason): / Best next step: / If the message does not tell you something, write not given and do not guess. Keep each line under 20 words. After the form, check your own work: tell me which lines came straight from the message and which are your own judgement. If I have not pasted a message yet, ask me for it.",
+   "steps": [
+    "Pick one old customer message and remove names, emails and other private details.",
+    "Paste the prompt below into Claude, then paste the message under it.",
+    "Check each line of the form against the message.",
+    "Try a second message that leaves something out, and see if Claude writes not given.",
+    "If it works, add the form to one agent or saved prompt you use."
+   ],
+   "t": "give Claude a fixed form to fill in",
+   "why": "A form keeps every answer in the same shape, so the next step of an agent can use it. Letting Claude write not given also makes it less likely to guess."
+  },
+  "quiz": [
+   {
+    "a": 1,
+    "o": [
+     "All the way through",
+     "At the start and end",
+     "Only in the middle"
+    ],
+    "q": "In the service study, when did friendly words work best?",
+    "why": "In the middle, customers want clear help with the problem."
+   },
+   {
+    "a": 2,
+    "o": [
+     "Your withdrawals",
+     "Your fund switches",
+     "Your monthly SIPs"
+    ],
+    "q": "What keeps running when you freeze a mutual fund folio?",
+    "why": "The freeze blocks withdrawals and switches, but SIPs carry on."
+   },
+   {
+    "a": 0,
+    "o": [
+     "A perfect format match",
+     "An answer in English",
+     "A reply to long texts"
+    ],
+    "q": "What do the newest Claude models no longer promise in the API?",
+    "why": "So your code should check the format before it uses the answer."
+   }
+  ],
+  "up": "2026-12-30T13:26:00Z"
+ },
+ {
   "at": "2026-12-29T07:20:51Z",
   "date": "2026-12-29",
   "headline": "Look back after a hard case: reviews lift performance by about 25%",
