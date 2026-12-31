@@ -111,6 +111,16 @@
   ],
   "latest": [
    {
+    "at": "2026-12-31T19:25:00Z",
+    "d": "The Finance Ministry kept every rate the same for January to March 2027. PPF stays at 7.1%, while the senior citizen scheme and Sukanya Samriddhi, a savings plan for girls, both stay at 8.2%.",
+    "s": "money",
+    "src": "Business Today",
+    "t": "PPF and small savings rates stay the same until March",
+    "url": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31",
+    "when": "31 Dec",
+    "why": "this is the decision the main brief was waiting for, so nothing changes if you or your family use PPF or post office schemes."
+   },
+   {
     "at": "2026-12-31T13:26:00Z",
     "d": "Anthropic says its iPhone and Android apps held code like the desktop device test, and that it will be removed in coming updates. On desktop, the test is gone from stable version 20.3155.2 and from latest version 20.9373.0 onwards.",
     "s": "claude",
@@ -195,7 +205,7 @@
     "why": "It ties one clear moment to one clear action."
    }
   ],
-  "up": "2026-12-31T13:26:00Z"
+  "up": "2026-12-31T19:25:00Z"
  },
  {
   "at": "2026-12-30T07:22:00Z",
