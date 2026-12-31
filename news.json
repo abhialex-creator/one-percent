@@ -111,6 +111,46 @@
   ],
   "latest": [
    {
+    "at": "2026-12-31T01:30:23Z",
+    "d": "The pause in fighting took effect hours after the first part of a prisoner swap, and is set to last until the evening of 1 January. Each side is due to free 700 prisoners over Wednesday and Thursday, which makes 1,400 in all.",
+    "s": "world",
+    "src": "CBS News",
+    "t": "New Year truce begins between Russia and Ukraine",
+    "url": "https://cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce",
+    "when": "30 Dec",
+    "why": "this clears up the two different swap numbers in the last update, and the next short truce is planned for 6 to 8 January."
+   },
+   {
+    "at": "2026-12-31T01:30:23Z",
+    "d": "Banks and other firms that the RBI oversees reported these between 1 January and 21 December, and the count is the highest since 2023. The RBI wants them to run cyber stress tests, but the report gives no details of the tests yet.",
+    "s": "money",
+    "src": "Indian Opinion",
+    "t": "Indian banks report 384 cyber incidents and ₹419 crore in losses",
+    "url": "https://indianopinion.org/today-in-india-30-december-2026/",
+    "when": "29 Dec",
+    "why": "from 1 January, new RBI rules can return part of the money lost in some digital frauds if you report it within five days."
+   },
+   {
+    "at": "2026-12-31T01:30:23Z",
+    "d": "The S&P 500 closed down 0.8% at 7,331.44 on Wednesday, and the Nasdaq also lost 0.8%. Technology shares led the fall, with Nvidia down 2.5%, on a day of light trading.",
+    "s": "money",
+    "src": "Yahoo Finance",
+    "t": "US shares fall for a third day in a row",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+    "when": "30 Dec",
+    "why": "the S&P 500 is still up about 7% for the year, which is useful to know if a fund you hold owns US shares."
+   },
+   {
+    "at": "2026-12-31T01:30:23Z",
+    "d": "A Quess Corp report says the number of tech workers rose 4.3% in 2026. Companies added 2.57 lakh people, which is 13.5% fewer than in 2025.",
+    "s": "work",
+    "src": "Indian Opinion",
+    "t": "India's tech workforce grows to 63 lakh, but hiring slows",
+    "url": "https://indianopinion.org/today-in-india-30-december-2026/",
+    "when": "30 Dec",
+    "why": "global companies' own tech centres in India added more people than last year, while IT services firms added fewer."
+   },
+   {
     "at": "2026-12-30T19:25:00Z",
     "d": "People who missed the main date can still file for income earned in 2025-26 until the end of Thursday. The late fee is ₹1,000 if total income is up to ₹5 lakh, and ₹5,000 above that.",
     "s": "money",
@@ -235,7 +275,7 @@
     "why": "So your code should check the format before it uses the answer."
    }
   ],
-  "up": "2026-12-30T19:25:00Z"
+  "up": "2026-12-31T01:30:23Z"
  },
  {
   "at": "2026-12-29T07:20:51Z",
