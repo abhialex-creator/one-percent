@@ -1,5 +1,203 @@
 [
  {
+  "at": "2026-12-31T07:23:00Z",
+  "date": "2026-12-31",
+  "headline": "UPI SMS alerts change tomorrow: check your bank has your right email",
+  "items": [
+   {
+    "d": "From 1 January, banks must send an SMS only for electronic payments above ₹500, and can choose what to do for smaller ones. HDFC Bank stops them for UPI payments of ₹500 or less on that day, and ICICI Bank changes its SMS service from 7 January.",
+    "must": true,
+    "s": "india",
+    "src": "Outlook Money",
+    "t": "Small UPI payments may stop sending SMS alerts from tomorrow",
+    "url": "https://www.outlookmoney.com/banking/new-upi-rules-from-january-1-2027-no-sms-alerts-for-transactions-up-to-rs-500-check-what-changes-for-customers",
+    "when": "starts 1 Jan",
+    "why": "check that your bank has your right email, because email alerts must continue for payments of any size"
+   },
+   {
+    "d": "A long guide on Claude's site lists 13 steps, from picking the right job to looking after the agent once it is live. It says to agree in writing what good work looks like before you build, and that the building itself is rarely the slowest part.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude",
+    "t": "How Anthropic's engineers build an AI agent, step by step",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "when": "7 Dec",
+    "why": "before your next agent, write down what a right answer looks like and which mistakes must never happen"
+   },
+   {
+    "d": "A review of 94 studies found that people did better at reaching their goals when they planned like this: if this happens, then I will do that. The gain was medium to large, and it was strongest when people really wanted the goal.",
+    "must": true,
+    "s": "work",
+    "src": "US National Cancer Institute",
+    "t": "Plan your next move early with an if-then plan",
+    "url": "https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions",
+    "when": "a classic from 2006",
+    "why": "try one on your next shift: if a customer sounds angry, then I will first repeat the problem back in simple words"
+   },
+   {
+    "d": "Foreign investors sold about ₹3.11 lakh crore more of Indian shares than they bought this year, while Indian institutions such as mutual funds bought about ₹6.82 lakh crore more than they sold. The Nifty still closed on Wednesday about 4% lower for the year, with one session left.",
+    "must": true,
+    "s": "money",
+    "src": "Daily Financial",
+    "t": "Indian institutions bought twice what foreign investors sold in 2026",
+    "url": "https://dailyfinancial.in/nifty-slides-to-25079-as-fed-minutes-turn-hawkish-can-the-years-last-session-trim-a-4-annual-loss/",
+    "when": "30 Dec",
+    "why": "money that goes into share-based funds through SIPs is part of that Indian buying"
+   },
+   {
+    "d": "The US State Department welcomed Türkiye's decision to dispose of the S-400 system it bought from Russia. It says this opens the way to working together again on F-35 fighter jets, if US law allows it.",
+    "must": true,
+    "s": "world",
+    "src": "Anadolu Agency",
+    "t": "Türkiye will give up its Russian air defence system",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407",
+    "when": "reported 31 Dec",
+    "why": "India uses the S-400 too, so this helps you follow defence news here"
+   },
+   {
+    "d": "Opus 5.6 and Sonnet 5.6 now give more realistic answers about how long their own work will take. On the Claude API, a short note tells them how fast they write, and developers do not need to switch anything on.",
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "New Claude models are better at guessing their own time",
+    "url": "https://claude.com/changelog/better-time-estimates",
+    "when": "21 Dec",
+    "why": "if you build with the API, ask for a time before a long agent run and then decide if you want to wait"
+   },
+   {
+    "d": "The Finance Ministry was due to announce the rates for January to March 2027 on 31 December. PPF pays 7.1% now and has not changed since April 2020, and the new decision was not in this morning's report.",
+    "s": "money",
+    "src": "Upstox",
+    "t": "New PPF and small savings rates are due today",
+    "url": "https://upstox.com/news/personal-finance/investing/public-provident-fund-ppf-interest-rate-for-january-march-2027/article-205874/",
+    "when": "31 Dec",
+    "why": "worth a look this evening if you or your family use PPF or post office schemes"
+   },
+   {
+    "d": "Fake SMS and WhatsApp messages carry links that ask people to pay a traffic fine, called a challan. The official payment site is echallan.parivahan.gov.in.",
+    "s": "india",
+    "src": "Indian Opinion",
+    "t": "Road ministry warns about fake traffic fine messages",
+    "url": "https://indianopinion.org/road-ministry-warns-motorists-against-fake-challan-payment-links/",
+    "when": "30 Dec",
+    "why": "type the address yourself instead of tapping a link, and tell your family to do the same"
+   },
+   {
+    "d": "The New York Times reported that SpaceX secretly used Anthropic's Claude to help train its Grok AI. Elon Musk disputes this, and says Grok uses about 130 trillion training tokens, the small pieces of text an AI learns from.",
+    "s": "ai",
+    "src": "Anadolu Agency",
+    "t": "Musk disputes report that Claude helped train Grok",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407",
+    "when": "reported 31 Dec",
+    "why": ""
+   },
+   {
+    "d": "The UN force there has finished its mandate and will now pull out, which should take about a year. The UN says it will keep doing its most important tasks while it leaves.",
+    "s": "world",
+    "src": "Anadolu Agency",
+    "t": "UN peacekeepers in Lebanon end their mission",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407",
+    "when": "reported 31 Dec",
+    "why": ""
+   },
+   {
+    "d": "The company behind Snapchat is settling claims from 39 US attorneys general about how children and teenagers used the app. The total could reach $500 million if more places join.",
+    "s": "world",
+    "src": "Anadolu Agency",
+    "t": "Snap to pay about $350 million over young users",
+    "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407",
+    "when": "reported 31 Dec",
+    "why": ""
+   }
+  ],
+  "latest": [
+   {
+    "at": "2026-12-31T13:26:00Z",
+    "d": "Anthropic says its iPhone and Android apps held code like the desktop device test, and that it will be removed in coming updates. On desktop, the test is gone from stable version 20.3155.2 and from latest version 20.9373.0 onwards.",
+    "s": "claude",
+    "src": "The Hacker News",
+    "t": "Claude's phone apps had similar hidden check code, now switched off",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "when": "29 Dec",
+    "why": "update your Claude desktop and phone apps so you have the versions without this code."
+   },
+   {
+    "at": "2026-12-31T13:26:00Z",
+    "d": "The Sensex closed at 82,249.19, up 0.86%, and the Nifty gained 0.92% to end at 25,309.90. Both still lost about 3% over the year, their first yearly fall in 11 years.",
+    "s": "money",
+    "src": "HDFC Sky",
+    "t": "Sensex jumps 703 points on the last trading day of 2026",
+    "url": "https://hdfcsky.com/news/market-close-report-today-december-31-2026-d-street-ends-2026-on-a-high",
+    "when": "31 Dec",
+    "why": "these are the final index numbers for 2026, useful when you compare how a fund did this year."
+   },
+   {
+    "at": "2026-12-31T13:26:00Z",
+    "d": "It cleared up talk of a price rise from 1 January. One report had looked at whether a home cylinder would cost ₹1,281 instead of ₹942.",
+    "s": "india",
+    "src": "Pune Pulse",
+    "t": "Government says home gas cylinder prices are not going up",
+    "url": "https://mypunepulse.com/lpg-cylinder-price-hike-2027-will-a-domestic-gas-cylinder-cost-%E2%82%B91281-instead-of-%E2%82%B9942-government-clarifies/",
+    "when": "31 Dec",
+    "why": "a handy fact if your family gets a message saying cooking gas will cost more from tomorrow."
+   },
+   {
+    "at": "2026-12-31T13:26:00Z",
+    "d": "Yemen's Houthi forces struck the Saudi capital again, and oil went up by more than 2%. Another report puts Brent crude, a main world oil price, at about $87.5 a barrel.",
+    "s": "world",
+    "src": "U.S. News",
+    "t": "Oil prices rise over 2% after new strikes on Riyadh",
+    "url": "https://money.usnews.com/investing/news/articles/2026-12-30/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh",
+    "when": "30 to 31 Dec",
+    "why": "India buys most of its oil from abroad, so a longer rise can push up fuel and transport costs."
+   }
+  ],
+  "learn": {
+   "prompt": "I want to check whether one task of mine needs an AI agent. The task is: [describe it in two or three sentences, with no private details]. Ask me up to five short questions, one at a time, about the steps, the tools it uses, where judgement is needed and how I would know the result is right. Then tell me which fits best: a saved prompt, a simple script or an agent. Give your main reason in two sentences. Next, list three things a good result must have and two mistakes that must never happen. If the simpler choice would work, say so plainly.",
+   "steps": [
+    "Pick one task you repeat every week, and leave out private details.",
+    "Paste the prompt below into Claude and describe the task.",
+    "Answer its questions one at a time.",
+    "Read its choice: saved prompt, simple script or agent.",
+    "Save the list of what a good result must have, and use it to test whatever you build."
+   ],
+   "t": "check if a task really needs an agent",
+   "why": "The first step in the engineers' guide is to rule out simpler tools. A saved prompt or a small script is often easier to test and look after than an agent."
+  },
+  "quiz": [
+   {
+    "a": 0,
+    "o": [
+     "Above ₹500",
+     "Above ₹1,000",
+     "Above ₹5,000"
+    ],
+    "q": "From 1 January, banks must send an SMS for electronic payments above what amount?",
+    "why": "For ₹500 or less, each bank can choose."
+   },
+   {
+    "a": 2,
+    "o": [
+     "What to name the agent",
+     "How fast it should talk",
+     "What good work looks like"
+    ],
+    "q": "What should you agree on in writing before you build an agent?",
+    "why": "Then you can test the agent against it and know when it is ready."
+   },
+   {
+    "a": 1,
+    "o": [
+     "I want to be much calmer on calls",
+     "If a call gets tense, I will slow down",
+     "Staying calm on calls is important"
+    ],
+    "q": "Which of these is an if-then plan?",
+    "why": "It ties one clear moment to one clear action."
+   }
+  ],
+  "up": "2026-12-31T13:26:00Z"
+ },
+ {
   "at": "2026-12-30T07:22:00Z",
   "date": "2026-12-30",
   "headline": "Be warm at the start and end, and practical in the middle",
