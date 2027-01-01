@@ -5,8 +5,8 @@
  "scope": "./",
  "display": "standalone",
  "orientation": "any",
- "background_color": "#050507",
- "theme_color": "#050507",
+ "background_color": "#0a0b0e",
+ "theme_color": "#0a0b0e",
  "icons": [
   {
    "src": "icons/edge-192.png",
