@@ -111,6 +111,56 @@
   ],
   "latest": [
    {
+    "at": "2027-01-01T19:31:00Z",
+    "d": "Officials count 72 bodies from five places, including 47 in Gund Gul Sheikh and 13 in a village called Abdulahan, and say 10 people are missing. Local people told The Wire that 51 died in Gund Gul Sheikh alone.",
+    "s": "india",
+    "src": "The Wire",
+    "t": "Gurez avalanche toll rises to 72 as another village is reached",
+    "url": "https://m.thewire.in/article/environment/thirteen-killed-in-fresh-kashmir-avalanche-as-gurez-toll-hits-72",
+    "when": "1 Jan",
+    "why": "this replaces the lower number in your main brief, and it may still change, so check the date before you share it."
+   },
+   {
+    "at": "2027-01-01T19:31:00Z",
+    "d": "The case is about the hidden device test in the Claude desktop app. It wants to cover people on free, Pro, Max and Ultra plans who were checked between 15 and 27 December.",
+    "s": "claude",
+    "src": "Tom's Hardware",
+    "t": "Claude users sue Anthropic over the hidden desktop app checks",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+    "when": "filed 30 Dec",
+    "why": "these are claims and not a court ruling, so there is nothing to do now, but it is a new step in a story you already follow."
+   },
+   {
+    "at": "2027-01-01T19:31:00Z",
+    "d": "The Jammu and Kashmir chief minister ordered it after the deaths in Gurez, to look at the delay in work meant to lower the danger. Telangana Today reports that the search will start again on Saturday.",
+    "s": "india",
+    "src": "Onmanorama",
+    "t": "Omar Abdullah orders probe into delayed avalanche safety work",
+    "url": "https://www.onmanorama.com/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html",
+    "when": "1 Jan",
+    "why": ""
+   },
+   {
+    "at": "2027-01-01T19:31:00Z",
+    "d": "Banks in Europe have stopped some online services for a time because they worry about attacks that use AI. Newsweek reports that in Italy the stop lasts four days.",
+    "s": "ai",
+    "src": "The Record",
+    "t": "Some European banks close online services over AI attack fears",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "when": "reported 1 Jan",
+    "why": "keep a second way to pay, and in your support work, tell people early what is down and when it should be back."
+   },
+   {
+    "at": "2027-01-01T19:31:00Z",
+    "d": "He also says that Iran is behaving badly. Another report says he has not yet decided what to do about Iran in 2027.",
+    "s": "world",
+    "src": "The Manila Times",
+    "t": "Trump says no attack on Iran is about to happen",
+    "url": "https://www.manilatimes.net/2027/01/01/world/trump-says-no-attacks-imminent-but-iran-is-misbehaving/2499796",
+    "when": "1 Jan",
+    "why": "earlier reports said he was thinking about new strikes, and news from there can move oil prices."
+   },
+   {
     "at": "2027-01-01T13:26:00Z",
     "d": "For over two years, titles of chats, projects and artifacts went by mistake to Sift, a company that helps spot fraud. Anthropic says full chats were not shared, and it is fixing the problem and working with Sift to delete the data.",
     "s": "claude",
@@ -205,7 +255,7 @@
     "why": "A skill is a set of instructions for doing a task well."
    }
   ],
-  "up": "2027-01-01T13:26:00Z"
+  "up": "2027-01-01T19:31:00Z"
  },
  {
   "at": "2026-12-31T07:23:00Z",
