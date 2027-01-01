@@ -1,5 +1,213 @@
 [
  {
+  "at": "2027-01-01T07:23:00Z",
+  "date": "2027-01-01",
+  "headline": "Keep your WhatsApp SIM in your phone: new checks start today",
+  "items": [
+   {
+    "d": "From 1 January, a new account needs the registered SIM in your main phone. Existing accounts will be checked in stages, and repeated failures can lead to limits or a logout, while linked web versions keep working.",
+    "must": true,
+    "s": "india",
+    "src": "Digit",
+    "t": "WhatsApp, Telegram and Signal start checking your SIM",
+    "url": "https://www.digit.in/news/general/9-new-rules-coming-into-effect-from-january-1-2027-sim-binding-sms-alerts-itr-fees-and-more.html",
+    "when": "starts 1 Jan",
+    "why": "keep the SIM for your WhatsApp number in your phone, and look for any check message inside the app itself"
+   },
+   {
+    "d": "MCP servers, the links between Claude and other apps, can now also give Claude skills, which are instructions for doing a task well. It is on for Pro, Max and Ultra, and comes on for eligible Team and Enterprise members on 21 January.",
+    "must": true,
+    "s": "claude",
+    "src": "Claude changelog",
+    "t": "Connected apps can now teach Claude how to do a job",
+    "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+    "when": "18 Dec",
+    "why": "when you connect a tool, check which skills it brings before you write your own instructions"
+   },
+   {
+    "d": "Researchers studied more than 50,000 calls to a bank's call centre. People who waited longer than expected also stayed longer on the call, so the advice is to give a careful estimate and then finish early.",
+    "must": true,
+    "s": "work",
+    "src": "University of Cincinnati",
+    "t": "Promise a safe waiting time, then beat it",
+    "url": "https://www.uc.edu/news/articles/2020/10/n20956581.html",
+    "when": "a study from 2020",
+    "why": "if you expect an answer by noon, promise it by evening, and send a short update on the way"
+   },
+   {
+    "d": "The Army says 30 bodies have been found in Gund Gul Sheikh, 107 people were rescued and 26 are missing. A Union minister has put the deaths at about 65, and a local lawmaker says the snow hit on 27 December.",
+    "must": true,
+    "s": "india",
+    "src": "Open Magazine",
+    "t": "Avalanche buries homes in a village in Kashmir's Gurez valley",
+    "url": "https://openthemagazine.com/india/gurez-valley-avalanche-30-dead-107-rescued-26-still-missing-in-kashmir",
+    "when": "1 Jan",
+    "why": "the numbers do not match yet, so check the date and source before you share any figure"
+   },
+   {
+    "d": "President Trump signed an order that raises the import tax on cars and main car parts from Canada to 35%, up from 25%. Canada's prime minister, Mark Carney, says it is not justified and that his country will respond if it takes effect.",
+    "must": true,
+    "s": "world",
+    "src": "Anadolu Agency",
+    "t": "US raises its tariff on Canadian cars to 35%",
+    "url": "https://www.aa.com.tr/en/turkiye/morning-briefing-jan-1-2027/4177648",
+    "when": "reported 1 Jan",
+    "why": ""
+   },
+   {
+    "d": "From 1 January, the lowest price of the last 30 days must appear next to any discounted price. Sites must also label paid listings, confirm a complaint within 48 hours and settle it within one month.",
+    "s": "india",
+    "src": "OTV",
+    "t": "Online shops must now show the 30-day lowest price",
+    "url": "https://odishatv.in/national/new-year-2027-9-rule-changes-coming-into-effect-from-today-banking-whatsapp-tax-rules-explained-12974357",
+    "when": "starts 1 Jan",
+    "why": "look at the 30-day price before you trust a big discount"
+   },
+   {
+    "d": "Since version 2.1.354, when you refuse a step, a subagent is less likely to look for another way to do it. The /goal command also takes up to 8,000 characters now, up from 4,000.",
+    "s": "claude",
+    "src": "Claude Code changelog",
+    "t": "Claude Code's helper agents respect your no more often",
+    "url": "https://code.claude.com/docs/en/changelog",
+    "when": "21 Dec",
+    "why": "you can put a longer plan into one goal once you update"
+   },
+   {
+    "d": "Security firm iVerify says up to 350 million iPhones could be at risk if they are not on iOS 27.3. The code is still being tested, and the report does not confirm a successful attack on users.",
+    "s": "world",
+    "src": "Indian Opinion",
+    "t": "Hackers are testing code against iPhones that are not updated",
+    "url": "https://indianopinion.org/hackers-test-iphone-exploit-as-350-million-devices-remain-exposed/",
+    "when": "31 Dec",
+    "why": "if you or your family use an iPhone, install the newest update today"
+   },
+   {
+    "d": "Both houses of Congress passed the law with no votes against, and it was set to begin on 1 January without President Trump's signature. It stops licences for Blackwell-class chips, and China says it will take steps in return.",
+    "s": "ai",
+    "src": "Regulating AI",
+    "t": "US law limiting AI chips for China due to start",
+    "url": "https://regulatingai.org/ai-governance-map-2027-us-chips-china-ai-law/",
+    "when": "written 28 Dec",
+    "why": "AI tools run on chips like these, so the next thing to watch is how China answers"
+   },
+   {
+    "d": "That is more than three times the $2.72 billion lost in 2025, says the data site DefiLlama. One attack on the exchange Binance in October made up about 70% of it.",
+    "s": "money",
+    "src": "Anadolu Agency",
+    "t": "Crypto thefts reached a record $9.06 billion in 2026",
+    "url": "https://www.aa.com.tr/en/turkiye/morning-briefing-jan-1-2027/4177648",
+    "when": "reported 1 Jan",
+    "why": ""
+   },
+   {
+    "d": "The law took effect on 1 January and covers everyone born on or after 1 January 2009. Because it goes by birth date, these people stay under the ban even as they get older.",
+    "s": "world",
+    "src": "Anadolu Agency",
+    "t": "UK bans tobacco sales to anyone born from 2009 onwards",
+    "url": "https://www.aa.com.tr/en/turkiye/morning-briefing-jan-1-2027/4177648",
+    "when": "starts 1 Jan",
+    "why": ""
+   }
+  ],
+  "latest": [
+   {
+    "at": "2027-01-01T13:26:00Z",
+    "d": "For over two years, titles of chats, projects and artifacts went by mistake to Sift, a company that helps spot fraud. Anthropic says full chats were not shared, and it is fixing the problem and working with Sift to delete the data.",
+    "s": "claude",
+    "src": "The Hacker News",
+    "t": "Anthropic admits it sent Claude chat titles to an outside firm",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "when": "1 Jan",
+    "why": "update Claude on your phone, and on your computer refresh open Claude tabs and restart the app, to get the fix."
+   },
+   {
+    "at": "2027-01-01T13:26:00Z",
+    "d": "The total was ₹1.75 lakh crore in December 2025. GST on imports grew 38.3%, much faster than the 17.9% rise in GST from sales inside India.",
+    "s": "money",
+    "src": "Business Today",
+    "t": "GST collection jumps 24% to ₹2.16 lakh crore in December",
+    "url": "https://www.businesstoday.in/latest/economy/story/gst-collections-jump-24-to-rs2-16-lakh-crore-is-indias-consumption-engine-back-in-full-gear-576743-2027-01-01",
+    "when": "1 Jan",
+    "why": "higher prices and a weaker rupee can also lift this number, so it does not only mean that people are buying more."
+   },
+   {
+    "at": "2027-01-01T13:26:00Z",
+    "d": "People near Bandar Abbas, Qeshm Island and Isfahan reported explosions early on Friday. The US military says it did nothing there, and Iranian officials also say no attack took place.",
+    "s": "world",
+    "src": "Euronews",
+    "t": "Blasts reported in Iran, but both Iran and US deny attack",
+    "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+    "when": "1 Jan",
+    "why": "nobody has explained the sounds yet, so be careful with videos that claim a new war has started."
+   },
+   {
+    "at": "2027-01-01T13:26:00Z",
+    "d": "They were taken to Srinagar on Friday, and more flights were planned. Some residents protested at a government office in Bandipora and asked for faster rescue of people who are still stuck.",
+    "s": "india",
+    "src": "Outlook India",
+    "t": "Air Force flies 77 people out of avalanche-hit Gurez",
+    "url": "https://www.outlookindia.com/national/breaking-news-india-live-updates-jammu-and-kashmir-avalanche-gurez-new-year-2027-wishes-imd-up-election-delimitation-commission-jan-1",
+    "when": "1 Jan",
+    "why": ""
+   },
+   {
+    "at": "2027-01-01T13:26:00Z",
+    "d": "The Sensex closed at about 82,154 and the Nifty at about 25,275, both down around 0.1%. Oil near $90 a barrel made investors careful, though the Nifty won back most of its early fall.",
+    "s": "money",
+    "src": "Upstox",
+    "t": "Sensex and Nifty slip slightly on first trading day of 2027",
+    "url": "https://upstox.com/news/market-news/stocks/nifty-sensex-end-lower-on-first-trading-day-of-2027-eicher-motors-gains-4-2-after-strong-december-sales/article-205947/",
+    "when": "1 Jan",
+    "why": "these are the first closing numbers of 2027, a handy starting point when you compare how a fund does this year."
+   }
+  ],
+  "learn": {
+   "prompt": "Help me write the description for a Claude Skill. The task is: [describe it in one or two sentences, with no private details]. First ask me up to three short questions, one at a time, about when I do this task and the words I would really type to ask for it. Then write three versions of the description, each under 50 words. Each one must say what the Skill does and when to use it. Next, write six sample requests: three that should start the Skill, and three that look close but should not. Show me in a table how each version would handle each request. End with the version you would pick and why, in one sentence. If the task is too big for one Skill, tell me how to split it.",
+   "steps": [
+    "Pick one task you repeat every week, and leave out private details.",
+    "Paste the prompt below into Claude and fill in the task.",
+    "Answer its questions, then choose the description you like best.",
+    "Try two of the sample requests and see if the right one starts the Skill.",
+    "Save the final line in your Skill, or keep it for the first one you build."
+   ],
+   "t": "write the line that tells Claude when to use a Skill",
+   "why": "Every Skill has a short description, and Claude reads it to decide when to use the Skill. A vague line means a good Skill may sit unused."
+  },
+  "quiz": [
+   {
+    "a": 2,
+    "o": [
+     "In any old phone",
+     "In a family phone",
+     "In your main phone"
+    ],
+    "q": "For a new WhatsApp account, where must the registered SIM be now?",
+    "why": "New accounts are tied to the SIM in your main phone."
+   },
+   {
+    "a": 0,
+    "o": [
+     "Stayed longer on the call",
+     "Ended the call much sooner",
+     "Called back the next day"
+    ],
+    "q": "In the bank study, what did people do after waiting longer than expected?",
+    "why": "So a careful estimate that you beat can save time for both sides."
+   },
+   {
+    "a": 1,
+    "o": [
+     "Extra free messages",
+     "Skills for doing a task",
+     "A faster chat window"
+    ],
+    "q": "Besides tools, what can an MCP server now give Claude?",
+    "why": "A skill is a set of instructions for doing a task well."
+   }
+  ],
+  "up": "2027-01-01T13:26:00Z"
+ },
+ {
   "at": "2026-12-31T07:23:00Z",
   "date": "2026-12-31",
   "headline": "UPI SMS alerts change tomorrow: check your bank has your right email",
