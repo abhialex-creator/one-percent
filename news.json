@@ -111,6 +111,46 @@
   ],
   "latest": [
    {
+    "at": "2027-01-01T01:26:00Z",
+    "d": "Unnamed sources say President Trump's security team discussed new strikes on Iran on Wednesday, and Iran's foreign minister replied that his country is prepared. Iran also says nine tankers have now caught fire in the Strait of Hormuz, but Reuters could not confirm this.",
+    "s": "world",
+    "src": "Asharq Al-Awsat",
+    "t": "Iran says it is ready for war as Trump weighs strikes",
+    "url": "https://english.aawsat.com/world/5358777-iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes",
+    "when": "31 Dec",
+    "why": "much of the world's oil passes through this strait, so trouble there can reach fuel prices in India."
+   },
+   {
+    "at": "2027-01-01T01:26:00Z",
+    "d": "Brent crude, a main world oil price, finished the year at $90.09 a barrel. Prices jumped again on Thursday after a report that the US may strike Iran.",
+    "s": "money",
+    "src": "Yahoo Finance",
+    "t": "Oil ends 2026 up 48%, at about $90 a barrel",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+    "when": "31 Dec",
+    "why": "costly oil can push up prices in general, which is one thing to know when markets move sharply."
+   },
+   {
+    "at": "2027-01-01T01:26:00Z",
+    "d": "Ukraine counts 3,940 Russian violations and says three people were killed, while Russia says Ukraine broke the truce 420 times. The prisoner swap still went ahead, with 700 more people freed on Thursday and 1,400 this week.",
+    "s": "world",
+    "src": "ABC News Australia",
+    "t": "Russia and Ukraine accuse each other of breaking New Year truce",
+    "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+    "when": "1 Jan",
+    "why": ""
+   },
+   {
+    "at": "2027-01-01T01:26:00Z",
+    "d": "The S&P 500 lost 0.9% on Thursday to close at 7,265.61, and the Nasdaq fell about 1%. Over the whole year the S&P 500 still gained 6.1% and the Nasdaq 5.3%.",
+    "s": "money",
+    "src": "Yahoo Finance",
+    "t": "US shares fall for a fourth day but end 2026 higher",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+    "when": "31 Dec",
+    "why": "these are the final 2026 numbers, useful if any fund you hold also owns US shares."
+   },
+   {
     "at": "2026-12-31T19:25:00Z",
     "d": "The Finance Ministry kept every rate the same for January to March 2027. PPF stays at 7.1%, while the senior citizen scheme and Sukanya Samriddhi, a savings plan for girls, both stay at 8.2%.",
     "s": "money",
@@ -205,7 +245,7 @@
     "why": "It ties one clear moment to one clear action."
    }
   ],
-  "up": "2026-12-31T19:25:00Z"
+  "up": "2027-01-01T01:26:00Z"
  },
  {
   "at": "2026-12-30T07:22:00Z",
