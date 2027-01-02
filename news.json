@@ -111,6 +111,56 @@
   ],
   "latest": [
    {
+    "at": "2027-01-02T01:26:00Z",
+    "d": "Israel says it and the US are hitting Iranian commanders, missile launch sites and air defences, and that Iran fired missiles at Israel minutes later, early on Saturday. Israel has closed its airspace, and the first reports gave no deaths or damage there.",
+    "s": "world",
+    "src": "The Defense Post",
+    "t": "US and Israel strike Iran again, and Iran fires missiles back",
+    "url": "https://thedefensepost.com/2027/01/01/iran-launches-missiles-at-israel-after-us-israeli-strikes-idf-says/",
+    "when": "2 Jan",
+    "why": "this overtakes the earlier story that no attack was near, and it can move oil prices and change flights through West Asia."
+   },
+   {
+    "at": "2027-01-02T01:26:00Z",
+    "d": "Since 21 December, use on most paid plans has counted only half towards the five-hour and weekly limits. This stops on 3 January at 4 PM US Pacific time, which is 5:30 AM on 4 January in India.",
+    "s": "claude",
+    "src": "MLQ.ai",
+    "t": "Claude's double usage offer ends early on Monday in India",
+    "url": "https://mlq.ai/news/anthropic-doubles-claude-usage-until-jan-3-and-adds-a-one-time-limit-reset/",
+    "when": "ends 4 Jan",
+    "why": "if you have a big Claude project waiting, this weekend is a good time to run it, as long as your account was made before the offer began."
+   },
+   {
+    "at": "2027-01-02T01:26:00Z",
+    "d": "The Lok Sabha passed the change in December, and the President has now given approval. It takes away the power of tax officers to arrest people under GST law.",
+    "s": "india",
+    "src": "The Daily Jagran",
+    "t": "President approves GST law that ends tax officers' arrest power",
+    "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-january-2-2027-check-top-national-international-and-sports-news-here-10342132",
+    "when": "reported 2 Jan",
+    "why": "this turns a change from your 24 December brief from a bill into a law."
+   },
+   {
+    "at": "2027-01-02T01:26:00Z",
+    "d": "The Indian Army has increased its rescue and relief work in the Minamarg area, which was hit by an avalanche. This is a different place from Gurez in Kashmir, where dozens of people died in late December.",
+    "s": "india",
+    "src": "The Daily Jagran",
+    "t": "Army steps up rescue after avalanche near Dras in Ladakh",
+    "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-january-2-2027-check-top-national-international-and-sports-news-here-10342132",
+    "when": "reported 2 Jan",
+    "why": "if someone you know is travelling in Kashmir or Ladakh, ask them to check local advice first."
+   },
+   {
+    "at": "2027-01-02T01:26:00Z",
+    "d": "The US has put a 15% import tax on refined copper under a trade rule called Section 232. The report says India's exports are not expected to be affected.",
+    "s": "money",
+    "src": "The Daily Jagran",
+    "t": "US puts a 15% tariff on refined copper",
+    "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-january-2-2027-check-top-national-international-and-sports-news-here-10342132",
+    "when": "reported 2 Jan",
+    "why": "copper goes into wires, phones and electric cars, so its price can touch many products."
+   },
+   {
     "at": "2027-01-01T19:31:00Z",
     "d": "Officials count 72 bodies from five places, including 47 in Gund Gul Sheikh and 13 in a village called Abdulahan, and say 10 people are missing. Local people told The Wire that 51 died in Gund Gul Sheikh alone.",
     "s": "india",
@@ -255,7 +305,7 @@
     "why": "A skill is a set of instructions for doing a task well."
    }
   ],
-  "up": "2027-01-01T19:31:00Z"
+  "up": "2027-01-02T01:26:00Z"
  },
  {
   "at": "2026-12-31T07:23:00Z",
